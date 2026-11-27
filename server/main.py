@@ -267,16 +267,20 @@ async def mcp_jsonrpc(req: McpRequest):
     }
 
 
+BUNDLED_DOCTOR_IMAGES = Path(__file__).resolve().parent / "data" / "doctor_images"
+IMAGES_SERVE_DIR = BUNDLED_DOCTOR_IMAGES if IS_VERCEL else DOCTOR_IMAGES_DIR
 if not IS_VERCEL:
-    DOCTOR_IMAGES_DIR.mkdir(parents=True, exist_ok=True)
-    app.mount("/doctor-images", StaticFiles(directory=DOCTOR_IMAGES_DIR), name="doctor-images")
+    IMAGES_SERVE_DIR.mkdir(parents=True, exist_ok=True)
+if IMAGES_SERVE_DIR.exists():
+    app.mount("/doctor-images", StaticFiles(directory=IMAGES_SERVE_DIR), name="doctor-images")
 
-    if CLIENT_DIST.exists():
+if CLIENT_DIST.exists():
+    if (CLIENT_DIST / "assets").exists():
         app.mount("/assets", StaticFiles(directory=CLIENT_DIST / "assets"), name="assets")
 
-        @app.get("/{full_path:path}")
-        async def serve_spa(full_path: str):
-            target = CLIENT_DIST / full_path
-            if full_path and target.exists() and target.is_file():
-                return FileResponse(target)
-            return FileResponse(CLIENT_DIST / "index.html")
+    @app.get("/{full_path:path}")
+    async def serve_spa(full_path: str):
+        target = CLIENT_DIST / full_path
+        if full_path and target.exists() and target.is_file():
+            return FileResponse(target)
+        return FileResponse(CLIENT_DIST / "index.html")

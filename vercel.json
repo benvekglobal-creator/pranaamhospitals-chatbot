@@ -5,14 +5,9 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 30,
-      "includeFiles": "server/**"
+      "includeFiles": "{server/**,client/dist/**}"
     }
   },
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/index.py" },
-    { "source": "/mcp", "destination": "/api/index.py" },
-    { "source": "/mcp/(.*)", "destination": "/api/index.py" }
-  ],
   "crons": [
     {
       "path": "/api/sync",
