@@ -1,0 +1,3682 @@
+{
+  "synced_at": "2026-11-27T08:09:58.267879+00:00",
+  "website": "https://pranaamhospitals.com",
+  "doctors": [
+    {
+      "id": "000039",
+      "name": "Dr. Manish Gour",
+      "designation": "Founder, Managing Director & Chief Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DCH, MBA",
+      "photo": "/doctor-images/000039.png",
+      "overview": "Chief Consultant & Managing Director, Pranaam Hospitals Dr. Manish Gour is a dedicated and highly experienced pediatrician committed to providing comprehensive healthcare for newborns, infants, children, and adolescents. With a strong foundation in evidence-based medicine and a compassionate approac",
+      "expertise": "Paediatric Infectious Diseases",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000039"
+    },
+    {
+      "id": "000102",
+      "name": "Dr. Praggya Srivastava",
+      "designation": "Founder & Director, Chief Consultant Obstetrician, Gynecologist",
+      "specialties": [
+        "Obstetrics & Gynaecology"
+      ],
+      "specialty": "Obstetrics & Gynaecology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MD",
+      "photo": "/doctor-images/000102.png",
+      "overview": "",
+      "expertise": "Advanced Laparoscopic Surgery",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000102"
+    },
+    {
+      "id": "000022",
+      "name": "Dr. Krishna Prasad Anne",
+      "designation": "Chief Consultant Physician",
+      "specialties": [
+        "General Medicine"
+      ],
+      "specialty": "General Medicine",
+      "locations": [
+        "Madinaguda",
+        "Zaheerabad"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001006000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MD",
+      "photo": "/doctor-images/000022.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000022"
+    },
+    {
+      "id": "000085",
+      "name": "Dr. Vishnuchand Zampani",
+      "designation": "Consultant Physician",
+      "specialties": [
+        "General Medicine"
+      ],
+      "specialty": "General Medicine",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DNB, FAMILY MEDICINE",
+      "photo": "/doctor-images/000085.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000085"
+    },
+    {
+      "id": "000347",
+      "name": "Dr. Nihar Meshram",
+      "designation": "Consultant Physician",
+      "specialties": [
+        "General Medicine"
+      ],
+      "specialty": "General Medicine",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DNB (INTERNAL MEDICINE) CERTIFIED IN ADVANCES IN DIABETOLOGY (RCP, UK) HEART FAILURE (ACC,USA)",
+      "photo": "/doctor-images/000347.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000347"
+    },
+    {
+      "id": "000255",
+      "name": "Dr. Harshini Makala",
+      "designation": "Consultant – General Medicine",
+      "specialties": [
+        "General Medicine"
+      ],
+      "specialty": "General Medicine",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MD INTERNAL MEDICINE",
+      "photo": "/doctor-images/000255.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000255"
+    },
+    {
+      "id": "000103",
+      "name": "Dr. Jayasri K",
+      "designation": "Consultant Obstetrician & Gynecologist",
+      "specialties": [
+        "Obstetrics & Gynaecology"
+      ],
+      "specialty": "Obstetrics & Gynaecology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS",
+      "photo": "/doctor-images/000103.jpg",
+      "overview": "",
+      "expertise": "General Medicine",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000103"
+    },
+    {
+      "id": "000033",
+      "name": "Dr. Soujanya, D",
+      "designation": "Consultant Obstetrician & Gynecologist",
+      "specialties": [
+        "Obstetrics & Gynaecology"
+      ],
+      "specialty": "Obstetrics & Gynaecology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DGO",
+      "photo": "/doctor-images/000033.jpg",
+      "overview": "",
+      "expertise": "Gynecologist",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000033"
+    },
+    {
+      "id": "000367",
+      "name": "Dr. Dhana Laxmi",
+      "designation": "Consultant – Obstetrics & Gynaecology",
+      "specialties": [
+        "Obstetrics & Gynaecology"
+      ],
+      "specialty": "Obstetrics & Gynaecology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS",
+      "photo": "/doctor-images/000367.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000367"
+    },
+    {
+      "id": "000349",
+      "name": "Dr. Divya Eluri",
+      "designation": "Consultant Obstetrician & Gynecologist",
+      "specialties": [
+        "Obstetrics & Gynaecology"
+      ],
+      "specialty": "Obstetrics & Gynaecology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS",
+      "photo": "/doctor-images/000349.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000349"
+    },
+    {
+      "id": "000361",
+      "name": "Dr. Koya Satya Sri",
+      "designation": "Consultant – Obstetrics & Gynaecology",
+      "specialties": [
+        "Obstetrics & Gynaecology"
+      ],
+      "specialty": "Obstetrics & Gynaecology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS, DNB",
+      "photo": "/doctor-images/000361.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000361"
+    },
+    {
+      "id": "000318",
+      "name": "Dr. K Venkata Priyanka",
+      "designation": "Consultant Fetal Medicine, Obstetrics and Gynecology",
+      "specialties": [
+        "Fetal Medicine"
+      ],
+      "specialty": "Fetal Medicine",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS",
+      "photo": "/doctor-images/000318.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000318"
+    },
+    {
+      "id": "000040",
+      "name": "Dr. Mirza Nizam Baig",
+      "designation": "Sr. Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DCH",
+      "photo": "/doctor-images/000040.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000040"
+    },
+    {
+      "id": "000042",
+      "name": "Dr. Prathyusha Jevaji",
+      "designation": "Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DCH, DNB",
+      "photo": "/doctor-images/000042.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000042"
+    },
+    {
+      "id": "000299",
+      "name": "Dr. I V N Kiranmaye",
+      "designation": "Consultant Neonatologist & Pediatrician",
+      "specialties": [
+        "Neonatology"
+      ],
+      "specialty": "Neonatology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,DCH,DNB Pediatrics, IAP Fellowship in Neonatology",
+      "photo": "/doctor-images/000299.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000299"
+    },
+    {
+      "id": "000175",
+      "name": "Dr. Mounika Kakollu",
+      "designation": "Consultant Neonatologist & Pediatrician",
+      "specialties": [
+        "Neonatology"
+      ],
+      "specialty": "Neonatology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MD,FELLOWSHIP IN NEONATOLOGY",
+      "photo": "/doctor-images/000175.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000175"
+    },
+    {
+      "id": "000156",
+      "name": "Dr. Swathi Guttikonda",
+      "designation": "Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DNB",
+      "photo": "/doctor-images/000156.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000156"
+    },
+    {
+      "id": "000238",
+      "name": "Dr. D Sandeep",
+      "designation": "Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,DCH,DMC/R/15791",
+      "photo": "/doctor-images/000238.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000238"
+    },
+    {
+      "id": "000313",
+      "name": "Dr. U.pooja",
+      "designation": "Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MD",
+      "photo": "/doctor-images/000313.jpg",
+      "overview": "Dr. U. Pooja is a dedicated and compassionate Paediatrician with 4 years of clinical experience in delivering comprehensive healthcare to infants, children, and adolescents. She completed her MBBS (2012–2018) and MD in Paediatrics (2019–2022) from Malla reddy Institute of Medical Sciences, where she",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000313"
+    },
+    {
+      "id": "000370",
+      "name": "Dr. G K Shravani",
+      "designation": "Consultant Pediatric Neurologist",
+      "specialties": [
+        "Neurology"
+      ],
+      "specialty": "Neurology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,DCH,DNB(Pediatric) Fellowship in Pediatric Neurology",
+      "photo": "/doctor-images/000370.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000370"
+    },
+    {
+      "id": "000214",
+      "name": "Dr. Jamir Arlikar",
+      "designation": "Consultant Pediatric Surgeon, Pediatric Urologist & Pediatric Laparoscopic Surgeon",
+      "specialties": [
+        "Paediatric Surgery"
+      ],
+      "specialty": "Paediatric Surgery",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS,Mch PEDIATRIC SURGERY",
+      "photo": "/doctor-images/000214.png",
+      "overview": "Dr. Jamir Arlikar is a highly accomplished and compassionate Paediatric Surgeon with extensive national and international experience in advanced pediatric surgical care. He is currently serving as Consultant Paediatric Surgeon at Pranaam Hospitals. Dr. Arlikar completed his MBBS from the University ",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000214"
+    },
+    {
+      "id": "000334",
+      "name": "Dr. Aashish Kodali",
+      "designation": "Consultant Pediatric Surgeon, Pediatric Urologist & Pediatric Laparoscopic Surgeon",
+      "specialties": [
+        "Paediatric Surgery"
+      ],
+      "specialty": "Paediatric Surgery",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS, MCh",
+      "photo": "/doctor-images/000334.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000334"
+    },
+    {
+      "id": "000327",
+      "name": "Dr. Sreekanth Gorre",
+      "designation": "Consultant General & Laparoscopic Surgeon",
+      "specialties": [
+        "General & Laproscopic Surgery"
+      ],
+      "specialty": "General & Laproscopic Surgery",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS (General Surgery)",
+      "photo": "/doctor-images/000327.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000327"
+    },
+    {
+      "id": "000344",
+      "name": "Dr. Botla Chanakya",
+      "designation": "Consultant General & Laparoscopic Surgeon",
+      "specialties": [
+        "General & Laproscopic Surgery"
+      ],
+      "specialty": "General & Laproscopic Surgery",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS (General Surgery)",
+      "photo": "/doctor-images/000344.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000344"
+    },
+    {
+      "id": "000034",
+      "name": "Dr. Chandra Kiran, M",
+      "designation": "Consultant Orthopaedic Surgeon",
+      "specialties": [
+        "Orthopaedics"
+      ],
+      "specialty": "Orthopaedics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS(ORTHO), FELLOWSHIP IN JOINT REPLACEMENT",
+      "photo": "/doctor-images/000034.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000034"
+    },
+    {
+      "id": "000294",
+      "name": "Dr. K.sridhar Reddy",
+      "designation": "Consultant Orthopaedic Surgeon",
+      "specialties": [
+        "Orthopaedics"
+      ],
+      "specialty": "Orthopaedics",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "M.S Orthopedic Surgery & Joint Replacement Surgery",
+      "photo": "/doctor-images/000294.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000294"
+    },
+    {
+      "id": "000131",
+      "name": "Dr. Harsha Vardhan Reddy K",
+      "designation": "Consultant Cardiologist",
+      "specialties": [
+        "Cardiology"
+      ],
+      "specialty": "Cardiology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MD, DM",
+      "photo": "/doctor-images/000131.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000131"
+    },
+    {
+      "id": "000374",
+      "name": "Dr. M Prasanna",
+      "designation": "Consultant – Nephrology",
+      "specialties": [
+        "Nephrology"
+      ],
+      "specialty": "Nephrology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MD,DM, (NEPROLOGY, ESE Neph(UK)",
+      "photo": "/doctor-images/000374.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000374"
+    },
+    {
+      "id": "000059",
+      "name": "Dr. Priyank Salecha",
+      "designation": "Consultant Urologist & Andrologist",
+      "specialties": [
+        "Urology & Andrology"
+      ],
+      "specialty": "Urology & Andrology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS,DNB",
+      "photo": "/doctor-images/000059.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000059"
+    },
+    {
+      "id": "000330",
+      "name": "Dr. Sunil Chowdary.m",
+      "designation": "Consultant Neurologist",
+      "specialties": [
+        "Neurology"
+      ],
+      "specialty": "Neurology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MD (Gen Med), DM (Neurology)",
+      "photo": "/doctor-images/000330.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000330"
+    },
+    {
+      "id": "000141",
+      "name": "Dr. Rohita Kumar Nayak",
+      "designation": "Sr Consultant Neuro & Spine Surgeon",
+      "specialties": [
+        "Brain And Spine Surgery"
+      ],
+      "specialty": "Brain And Spine Surgery",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS,MCH",
+      "photo": "/doctor-images/000141.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000141"
+    },
+    {
+      "id": "000329",
+      "name": "Dr. Rekha Choudhary",
+      "designation": "Consultant ENT Surgeon",
+      "specialties": [
+        "ENT"
+      ],
+      "specialty": "ENT",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS-ENT",
+      "photo": "/doctor-images/000329.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000329"
+    },
+    {
+      "id": "000010",
+      "name": "Dr. Sonal Agarwala",
+      "designation": "Consultant Cosmetologist & Dermatosurgeon",
+      "specialties": [
+        "Dermatology"
+      ],
+      "specialty": "Dermatology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MD,DNB(DVL)",
+      "photo": "/doctor-images/000010.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000010"
+    },
+    {
+      "id": "000311",
+      "name": "Dr. Shambhavi Vallapureddy",
+      "designation": "Consultant Cosmetologist & Dermatosurgeon",
+      "specialties": [
+        "Dermatology"
+      ],
+      "specialty": "Dermatology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS. MD. DNB. DVL. FAMD",
+      "photo": "/doctor-images/000311.jpg",
+      "overview": "Dr. Shambhavi Vallapureddy, MBBS, Gold Medalist in MD-DNB (DVL), FAMD, is a highly skilled Dermatologist, Venereologist, and Aesthetic Medicine Specialist with over 7 years of clinical experience. Renowned for her expertise in evidence-based dermatology and advanced aesthetic care, she provides comp",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000311"
+    },
+    {
+      "id": "000048",
+      "name": "Dr. Amar Raghu, G",
+      "designation": "Consultant Plastic Surgery",
+      "specialties": [
+        "Plastic Surgery"
+      ],
+      "specialty": "Plastic Surgery",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS, MCh",
+      "photo": "/doctor-images/000048.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000048"
+    },
+    {
+      "id": "000359",
+      "name": "Dr. Karumanchi Prasad",
+      "designation": "Consultant Cosmetologist & Dermatosurgeon",
+      "specialties": [
+        "Dermatology"
+      ],
+      "specialty": "Dermatology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MD (SKIN)",
+      "photo": "/doctor-images/000359.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000359"
+    },
+    {
+      "id": "000316",
+      "name": "Dr. Nirosha",
+      "designation": "Consultant Dental Surgeon",
+      "specialties": [
+        "Dental"
+      ],
+      "specialty": "Dental",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "BDS MDS- PERIODONTIST",
+      "photo": "/doctor-images/000316.jpg",
+      "overview": "Dr. Nirosha, BDS, MDS (Periodontics and Implantology), is a highly skilled and compassionate dental specialist with over 9 years of clinical experience, currently practicing at Pranaam Hospitals. A Gold Medalist in BDS, she has consistently demonstrated academic excellence and clinical precision thr",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000316"
+    },
+    {
+      "id": "000051",
+      "name": "Dr. Rita Roy",
+      "designation": "Consultant Psychologist",
+      "specialties": [
+        "Psychology"
+      ],
+      "specialty": "Psychology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "M.Phil (Clinical Psychology), PGDPC",
+      "photo": "/doctor-images/000051.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000051"
+    },
+    {
+      "id": "000155",
+      "name": "Dr. B.manoj Kumar",
+      "designation": "Chief Anesthesiologist & Intensivist",
+      "specialties": [
+        "Anaesthesiology"
+      ],
+      "specialty": "Anaesthesiology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,DNB,FCAI,EDAIC",
+      "photo": "/doctor-images/000155.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000155"
+    },
+    {
+      "id": "000012",
+      "name": "Dr. Kalyan Chakravarthy",
+      "designation": "Consultant Endocrinologist",
+      "specialties": [
+        "Endocrinology"
+      ],
+      "specialty": "Endocrinology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MRCP-Endo & Diab, CCT",
+      "photo": "/doctor-images/000012.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000012"
+    },
+    {
+      "id": "000092",
+      "name": "Dr. G Aarti",
+      "designation": "Consultant Physiotherapist & Yogatherapist",
+      "specialties": [
+        "Physiotherapy"
+      ],
+      "specialty": "Physiotherapy",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "BPTh, YOGA THERAPIST, CLINICAL NUTRITIONIST",
+      "photo": "/doctor-images/000092.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000092"
+    },
+    {
+      "id": "000260",
+      "name": "Dr. K.c.goutham Reddy",
+      "designation": "Consultant Medical Oncologist",
+      "specialties": [
+        "Oncologist"
+      ],
+      "specialty": "Oncologist",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DFM(FAM MEDICINE), DNB(RADIATION ONCOLOGY), FHPRT, DRNB(MEDICAL ONCOLOGY), FPM(PAIN MEDICAL)",
+      "photo": "/doctor-images/000260.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000260"
+    },
+    {
+      "id": "000290",
+      "name": "Dr. A. Shalini",
+      "designation": "Consultant Fetal Medicine, Obstetrics and Gynecology",
+      "specialties": [
+        "Fetal Medicine"
+      ],
+      "specialty": "Fetal Medicine",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MS",
+      "photo": "/doctor-images/000290.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000290"
+    },
+    {
+      "id": "000262",
+      "name": "Dr. Shameem Unnisa Shaikh",
+      "designation": "Consultant General & Laparoscopic Surgeon",
+      "specialties": [
+        "General & Laproscopic Surgery"
+      ],
+      "specialty": "General & Laproscopic Surgery",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS(General Surgery), (BREAST ONCOPLASTY), FBCD, FISCP",
+      "photo": "/doctor-images/000262.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000262"
+    },
+    {
+      "id": "000298",
+      "name": "Dr. A.N Sekhar",
+      "designation": "Consultant Surgical Oncologist",
+      "specialties": [
+        "Oncologist"
+      ],
+      "specialty": "Oncologist",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, MS (Gen.Surg), DrNB (Surg.Onco) FALS (Robotic Surgery)",
+      "photo": "/doctor-images/000298.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000298"
+    },
+    {
+      "id": "000333",
+      "name": "Dr. K Himansh Reddy",
+      "designation": "Consultant Radiologist",
+      "specialties": [
+        "Radiology"
+      ],
+      "specialty": "Radiology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MD",
+      "photo": "/doctor-images/000333.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000333"
+    },
+    {
+      "id": "000317",
+      "name": "MR. Gogineni Kishore Sai",
+      "designation": "Consultant Genetic Counsellor",
+      "specialties": [
+        "Genetics"
+      ],
+      "specialty": "Genetics",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "M,Sc KMC, Manipal",
+      "photo": "/doctor-images/000317.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000317"
+    },
+    {
+      "id": "000350",
+      "name": "Dr. Sai Sushmitha",
+      "designation": "Consultant – Physiotherapy",
+      "specialties": [
+        "Physiotherapy"
+      ],
+      "specialty": "Physiotherapy",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "BPT",
+      "photo": "/doctor-images/000350.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000350"
+    },
+    {
+      "id": "000049",
+      "name": "Dr. Vikram A",
+      "designation": "Consultant Psychiatrist",
+      "specialties": [
+        "Psychiatry"
+      ],
+      "specialty": "Psychiatry",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS, DPM",
+      "photo": "/doctor-images/000049.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000049"
+    },
+    {
+      "id": "000395",
+      "name": "Dr. Niranjan",
+      "designation": "Consultant – Pulmonology",
+      "specialties": [
+        "Pulmonology"
+      ],
+      "specialty": "Pulmonology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,DNB(Respiratory Medicine)",
+      "photo": "",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000395"
+    },
+    {
+      "id": "000380",
+      "name": "Dr. Surya Prakash",
+      "designation": "Consultant – Gastroenterology",
+      "specialties": [
+        "Gastroenterology"
+      ],
+      "specialty": "Gastroenterology",
+      "locations": [
+        "Madinaguda"
+      ],
+      "hospital_ids": [
+        "001001001000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MD, DM (Gastroenterology)",
+      "photo": "",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000380"
+    },
+    {
+      "id": "000352",
+      "name": "Dr. Vamshikrishna Maddineni",
+      "designation": "Consultant Radiologist",
+      "specialties": [
+        "Radiology"
+      ],
+      "specialty": "Radiology",
+      "locations": [
+        "Madinaguda",
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001001000",
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001001000",
+      "qualifications": "MBBS,MD",
+      "photo": "/doctor-images/000352.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000352"
+    },
+    {
+      "id": "000241",
+      "name": "Dr. Aravind Meka",
+      "designation": "Consultant Pediatrician",
+      "specialties": [
+        "Paediatrics"
+      ],
+      "specialty": "Paediatrics",
+      "locations": [
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001002000",
+      "qualifications": "M.D.PEDIATRICS",
+      "photo": "/doctor-images/000241.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000241"
+    },
+    {
+      "id": "000007",
+      "name": "Dr. Ravi Gurram",
+      "designation": "Consultant Prosthodontist & Implantologist",
+      "specialties": [
+        "Dental"
+      ],
+      "specialty": "Dental",
+      "locations": [
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001002000",
+      "qualifications": "BDS, MDS",
+      "photo": "/doctor-images/000007.png",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000007"
+    },
+    {
+      "id": "000047",
+      "name": "Dr. Smaranika Das",
+      "designation": "Consultant Physiotherapist & Yogatherapist",
+      "specialties": [
+        "Physiotherapy"
+      ],
+      "specialty": "Physiotherapy",
+      "locations": [
+        "Nallagandla"
+      ],
+      "hospital_ids": [
+        "001001002000"
+      ],
+      "primary_hospital_id": "001001002000",
+      "qualifications": "MIAP, MIAFT, D. ACU.",
+      "photo": "/doctor-images/000047.jpg",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000047"
+    },
+    {
+      "id": "000363",
+      "name": "Dr. Kola Praveen Kumar",
+      "designation": "Consultant – General Surgery",
+      "specialties": [
+        "General Surgery"
+      ],
+      "specialty": "General Surgery",
+      "locations": [
+        "Guntur"
+      ],
+      "hospital_ids": [
+        "001001007000"
+      ],
+      "primary_hospital_id": "001001007000",
+      "qualifications": "MBBS., MS (Gen.Surgery), FMAS, FIAGES, FISCP",
+      "photo": "",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000363"
+    },
+    {
+      "id": "000364",
+      "name": "Dr. Naraparaju Nanditha",
+      "designation": "Consultant – ENT",
+      "specialties": [
+        "ENT"
+      ],
+      "specialty": "ENT",
+      "locations": [
+        "Guntur"
+      ],
+      "hospital_ids": [
+        "001001007000"
+      ],
+      "primary_hospital_id": "001001007000",
+      "qualifications": "MBBS., MS (ENT)",
+      "photo": "",
+      "overview": "",
+      "expertise": "",
+      "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000364"
+    }
+  ],
+  "branch_doctors": {
+    "Madinaguda": [
+      {
+        "id": "000039",
+        "name": "Dr. Manish Gour",
+        "designation": "Founder, Managing Director & Chief Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DCH, MBA",
+        "photo": "/doctor-images/000039.png",
+        "overview": "Chief Consultant & Managing Director, Pranaam Hospitals Dr. Manish Gour is a dedicated and highly experienced pediatrician committed to providing comprehensive healthcare for newborns, infants, children, and adolescents. With a strong foundation in evidence-based medicine and a compassionate approac",
+        "expertise": "Paediatric Infectious Diseases",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000039"
+      },
+      {
+        "id": "000102",
+        "name": "Dr. Praggya Srivastava",
+        "designation": "Founder & Director, Chief Consultant Obstetrician, Gynecologist",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MD",
+        "photo": "/doctor-images/000102.png",
+        "overview": "",
+        "expertise": "Advanced Laparoscopic Surgery",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000102"
+      },
+      {
+        "id": "000022",
+        "name": "Dr. Krishna Prasad Anne",
+        "designation": "Chief Consultant Physician",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Madinaguda",
+          "Zaheerabad"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001006000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MD",
+        "photo": "/doctor-images/000022.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000022"
+      },
+      {
+        "id": "000085",
+        "name": "Dr. Vishnuchand Zampani",
+        "designation": "Consultant Physician",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DNB, FAMILY MEDICINE",
+        "photo": "/doctor-images/000085.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000085"
+      },
+      {
+        "id": "000347",
+        "name": "Dr. Nihar Meshram",
+        "designation": "Consultant Physician",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DNB (INTERNAL MEDICINE) CERTIFIED IN ADVANCES IN DIABETOLOGY (RCP, UK) HEART FAILURE (ACC,USA)",
+        "photo": "/doctor-images/000347.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000347"
+      },
+      {
+        "id": "000255",
+        "name": "Dr. Harshini Makala",
+        "designation": "Consultant – General Medicine",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MD INTERNAL MEDICINE",
+        "photo": "/doctor-images/000255.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000255"
+      },
+      {
+        "id": "000103",
+        "name": "Dr. Jayasri K",
+        "designation": "Consultant Obstetrician & Gynecologist",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS",
+        "photo": "/doctor-images/000103.jpg",
+        "overview": "",
+        "expertise": "General Medicine",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000103"
+      },
+      {
+        "id": "000033",
+        "name": "Dr. Soujanya, D",
+        "designation": "Consultant Obstetrician & Gynecologist",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DGO",
+        "photo": "/doctor-images/000033.jpg",
+        "overview": "",
+        "expertise": "Gynecologist",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000033"
+      },
+      {
+        "id": "000367",
+        "name": "Dr. Dhana Laxmi",
+        "designation": "Consultant – Obstetrics & Gynaecology",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS",
+        "photo": "/doctor-images/000367.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000367"
+      },
+      {
+        "id": "000349",
+        "name": "Dr. Divya Eluri",
+        "designation": "Consultant Obstetrician & Gynecologist",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS",
+        "photo": "/doctor-images/000349.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000349"
+      },
+      {
+        "id": "000361",
+        "name": "Dr. Koya Satya Sri",
+        "designation": "Consultant – Obstetrics & Gynaecology",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS, DNB",
+        "photo": "/doctor-images/000361.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000361"
+      },
+      {
+        "id": "000318",
+        "name": "Dr. K Venkata Priyanka",
+        "designation": "Consultant Fetal Medicine, Obstetrics and Gynecology",
+        "specialties": [
+          "Fetal Medicine"
+        ],
+        "specialty": "Fetal Medicine",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS",
+        "photo": "/doctor-images/000318.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000318"
+      },
+      {
+        "id": "000040",
+        "name": "Dr. Mirza Nizam Baig",
+        "designation": "Sr. Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DCH",
+        "photo": "/doctor-images/000040.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000040"
+      },
+      {
+        "id": "000042",
+        "name": "Dr. Prathyusha Jevaji",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DCH, DNB",
+        "photo": "/doctor-images/000042.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000042"
+      },
+      {
+        "id": "000299",
+        "name": "Dr. I V N Kiranmaye",
+        "designation": "Consultant Neonatologist & Pediatrician",
+        "specialties": [
+          "Neonatology"
+        ],
+        "specialty": "Neonatology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,DCH,DNB Pediatrics, IAP Fellowship in Neonatology",
+        "photo": "/doctor-images/000299.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000299"
+      },
+      {
+        "id": "000175",
+        "name": "Dr. Mounika Kakollu",
+        "designation": "Consultant Neonatologist & Pediatrician",
+        "specialties": [
+          "Neonatology"
+        ],
+        "specialty": "Neonatology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MD,FELLOWSHIP IN NEONATOLOGY",
+        "photo": "/doctor-images/000175.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000175"
+      },
+      {
+        "id": "000156",
+        "name": "Dr. Swathi Guttikonda",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DNB",
+        "photo": "/doctor-images/000156.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000156"
+      },
+      {
+        "id": "000238",
+        "name": "Dr. D Sandeep",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,DCH,DMC/R/15791",
+        "photo": "/doctor-images/000238.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000238"
+      },
+      {
+        "id": "000313",
+        "name": "Dr. U.pooja",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MD",
+        "photo": "/doctor-images/000313.jpg",
+        "overview": "Dr. U. Pooja is a dedicated and compassionate Paediatrician with 4 years of clinical experience in delivering comprehensive healthcare to infants, children, and adolescents. She completed her MBBS (2012–2018) and MD in Paediatrics (2019–2022) from Malla reddy Institute of Medical Sciences, where she",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000313"
+      },
+      {
+        "id": "000370",
+        "name": "Dr. G K Shravani",
+        "designation": "Consultant Pediatric Neurologist",
+        "specialties": [
+          "Neurology"
+        ],
+        "specialty": "Neurology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,DCH,DNB(Pediatric) Fellowship in Pediatric Neurology",
+        "photo": "/doctor-images/000370.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000370"
+      },
+      {
+        "id": "000214",
+        "name": "Dr. Jamir Arlikar",
+        "designation": "Consultant Pediatric Surgeon, Pediatric Urologist & Pediatric Laparoscopic Surgeon",
+        "specialties": [
+          "Paediatric Surgery"
+        ],
+        "specialty": "Paediatric Surgery",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS,Mch PEDIATRIC SURGERY",
+        "photo": "/doctor-images/000214.png",
+        "overview": "Dr. Jamir Arlikar is a highly accomplished and compassionate Paediatric Surgeon with extensive national and international experience in advanced pediatric surgical care. He is currently serving as Consultant Paediatric Surgeon at Pranaam Hospitals. Dr. Arlikar completed his MBBS from the University ",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000214"
+      },
+      {
+        "id": "000334",
+        "name": "Dr. Aashish Kodali",
+        "designation": "Consultant Pediatric Surgeon, Pediatric Urologist & Pediatric Laparoscopic Surgeon",
+        "specialties": [
+          "Paediatric Surgery"
+        ],
+        "specialty": "Paediatric Surgery",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS, MCh",
+        "photo": "/doctor-images/000334.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000334"
+      },
+      {
+        "id": "000327",
+        "name": "Dr. Sreekanth Gorre",
+        "designation": "Consultant General & Laparoscopic Surgeon",
+        "specialties": [
+          "General & Laproscopic Surgery"
+        ],
+        "specialty": "General & Laproscopic Surgery",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS (General Surgery)",
+        "photo": "/doctor-images/000327.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000327"
+      },
+      {
+        "id": "000344",
+        "name": "Dr. Botla Chanakya",
+        "designation": "Consultant General & Laparoscopic Surgeon",
+        "specialties": [
+          "General & Laproscopic Surgery"
+        ],
+        "specialty": "General & Laproscopic Surgery",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS (General Surgery)",
+        "photo": "/doctor-images/000344.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000344"
+      },
+      {
+        "id": "000034",
+        "name": "Dr. Chandra Kiran, M",
+        "designation": "Consultant Orthopaedic Surgeon",
+        "specialties": [
+          "Orthopaedics"
+        ],
+        "specialty": "Orthopaedics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS(ORTHO), FELLOWSHIP IN JOINT REPLACEMENT",
+        "photo": "/doctor-images/000034.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000034"
+      },
+      {
+        "id": "000294",
+        "name": "Dr. K.sridhar Reddy",
+        "designation": "Consultant Orthopaedic Surgeon",
+        "specialties": [
+          "Orthopaedics"
+        ],
+        "specialty": "Orthopaedics",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "M.S Orthopedic Surgery & Joint Replacement Surgery",
+        "photo": "/doctor-images/000294.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000294"
+      },
+      {
+        "id": "000131",
+        "name": "Dr. Harsha Vardhan Reddy K",
+        "designation": "Consultant Cardiologist",
+        "specialties": [
+          "Cardiology"
+        ],
+        "specialty": "Cardiology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MD, DM",
+        "photo": "/doctor-images/000131.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000131"
+      },
+      {
+        "id": "000374",
+        "name": "Dr. M Prasanna",
+        "designation": "Consultant – Nephrology",
+        "specialties": [
+          "Nephrology"
+        ],
+        "specialty": "Nephrology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MD,DM, (NEPROLOGY, ESE Neph(UK)",
+        "photo": "/doctor-images/000374.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000374"
+      },
+      {
+        "id": "000059",
+        "name": "Dr. Priyank Salecha",
+        "designation": "Consultant Urologist & Andrologist",
+        "specialties": [
+          "Urology & Andrology"
+        ],
+        "specialty": "Urology & Andrology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS,DNB",
+        "photo": "/doctor-images/000059.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000059"
+      },
+      {
+        "id": "000330",
+        "name": "Dr. Sunil Chowdary.m",
+        "designation": "Consultant Neurologist",
+        "specialties": [
+          "Neurology"
+        ],
+        "specialty": "Neurology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MD (Gen Med), DM (Neurology)",
+        "photo": "/doctor-images/000330.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000330"
+      },
+      {
+        "id": "000141",
+        "name": "Dr. Rohita Kumar Nayak",
+        "designation": "Sr Consultant Neuro & Spine Surgeon",
+        "specialties": [
+          "Brain And Spine Surgery"
+        ],
+        "specialty": "Brain And Spine Surgery",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS,MCH",
+        "photo": "/doctor-images/000141.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000141"
+      },
+      {
+        "id": "000329",
+        "name": "Dr. Rekha Choudhary",
+        "designation": "Consultant ENT Surgeon",
+        "specialties": [
+          "ENT"
+        ],
+        "specialty": "ENT",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS-ENT",
+        "photo": "/doctor-images/000329.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000329"
+      },
+      {
+        "id": "000010",
+        "name": "Dr. Sonal Agarwala",
+        "designation": "Consultant Cosmetologist & Dermatosurgeon",
+        "specialties": [
+          "Dermatology"
+        ],
+        "specialty": "Dermatology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MD,DNB(DVL)",
+        "photo": "/doctor-images/000010.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000010"
+      },
+      {
+        "id": "000311",
+        "name": "Dr. Shambhavi Vallapureddy",
+        "designation": "Consultant Cosmetologist & Dermatosurgeon",
+        "specialties": [
+          "Dermatology"
+        ],
+        "specialty": "Dermatology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS. MD. DNB. DVL. FAMD",
+        "photo": "/doctor-images/000311.jpg",
+        "overview": "Dr. Shambhavi Vallapureddy, MBBS, Gold Medalist in MD-DNB (DVL), FAMD, is a highly skilled Dermatologist, Venereologist, and Aesthetic Medicine Specialist with over 7 years of clinical experience. Renowned for her expertise in evidence-based dermatology and advanced aesthetic care, she provides comp",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000311"
+      },
+      {
+        "id": "000048",
+        "name": "Dr. Amar Raghu, G",
+        "designation": "Consultant Plastic Surgery",
+        "specialties": [
+          "Plastic Surgery"
+        ],
+        "specialty": "Plastic Surgery",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS, MCh",
+        "photo": "/doctor-images/000048.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000048"
+      },
+      {
+        "id": "000359",
+        "name": "Dr. Karumanchi Prasad",
+        "designation": "Consultant Cosmetologist & Dermatosurgeon",
+        "specialties": [
+          "Dermatology"
+        ],
+        "specialty": "Dermatology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MD (SKIN)",
+        "photo": "/doctor-images/000359.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000359"
+      },
+      {
+        "id": "000316",
+        "name": "Dr. Nirosha",
+        "designation": "Consultant Dental Surgeon",
+        "specialties": [
+          "Dental"
+        ],
+        "specialty": "Dental",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "BDS MDS- PERIODONTIST",
+        "photo": "/doctor-images/000316.jpg",
+        "overview": "Dr. Nirosha, BDS, MDS (Periodontics and Implantology), is a highly skilled and compassionate dental specialist with over 9 years of clinical experience, currently practicing at Pranaam Hospitals. A Gold Medalist in BDS, she has consistently demonstrated academic excellence and clinical precision thr",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000316"
+      },
+      {
+        "id": "000051",
+        "name": "Dr. Rita Roy",
+        "designation": "Consultant Psychologist",
+        "specialties": [
+          "Psychology"
+        ],
+        "specialty": "Psychology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "M.Phil (Clinical Psychology), PGDPC",
+        "photo": "/doctor-images/000051.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000051"
+      },
+      {
+        "id": "000155",
+        "name": "Dr. B.manoj Kumar",
+        "designation": "Chief Anesthesiologist & Intensivist",
+        "specialties": [
+          "Anaesthesiology"
+        ],
+        "specialty": "Anaesthesiology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,DNB,FCAI,EDAIC",
+        "photo": "/doctor-images/000155.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000155"
+      },
+      {
+        "id": "000012",
+        "name": "Dr. Kalyan Chakravarthy",
+        "designation": "Consultant Endocrinologist",
+        "specialties": [
+          "Endocrinology"
+        ],
+        "specialty": "Endocrinology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MRCP-Endo & Diab, CCT",
+        "photo": "/doctor-images/000012.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000012"
+      },
+      {
+        "id": "000092",
+        "name": "Dr. G Aarti",
+        "designation": "Consultant Physiotherapist & Yogatherapist",
+        "specialties": [
+          "Physiotherapy"
+        ],
+        "specialty": "Physiotherapy",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "BPTh, YOGA THERAPIST, CLINICAL NUTRITIONIST",
+        "photo": "/doctor-images/000092.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000092"
+      },
+      {
+        "id": "000260",
+        "name": "Dr. K.c.goutham Reddy",
+        "designation": "Consultant Medical Oncologist",
+        "specialties": [
+          "Oncologist"
+        ],
+        "specialty": "Oncologist",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DFM(FAM MEDICINE), DNB(RADIATION ONCOLOGY), FHPRT, DRNB(MEDICAL ONCOLOGY), FPM(PAIN MEDICAL)",
+        "photo": "/doctor-images/000260.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000260"
+      },
+      {
+        "id": "000290",
+        "name": "Dr. A. Shalini",
+        "designation": "Consultant Fetal Medicine, Obstetrics and Gynecology",
+        "specialties": [
+          "Fetal Medicine"
+        ],
+        "specialty": "Fetal Medicine",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MS",
+        "photo": "/doctor-images/000290.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000290"
+      },
+      {
+        "id": "000262",
+        "name": "Dr. Shameem Unnisa Shaikh",
+        "designation": "Consultant General & Laparoscopic Surgeon",
+        "specialties": [
+          "General & Laproscopic Surgery"
+        ],
+        "specialty": "General & Laproscopic Surgery",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS(General Surgery), (BREAST ONCOPLASTY), FBCD, FISCP",
+        "photo": "/doctor-images/000262.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000262"
+      },
+      {
+        "id": "000298",
+        "name": "Dr. A.N Sekhar",
+        "designation": "Consultant Surgical Oncologist",
+        "specialties": [
+          "Oncologist"
+        ],
+        "specialty": "Oncologist",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, MS (Gen.Surg), DrNB (Surg.Onco) FALS (Robotic Surgery)",
+        "photo": "/doctor-images/000298.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000298"
+      },
+      {
+        "id": "000333",
+        "name": "Dr. K Himansh Reddy",
+        "designation": "Consultant Radiologist",
+        "specialties": [
+          "Radiology"
+        ],
+        "specialty": "Radiology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MD",
+        "photo": "/doctor-images/000333.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000333"
+      },
+      {
+        "id": "000317",
+        "name": "MR. Gogineni Kishore Sai",
+        "designation": "Consultant Genetic Counsellor",
+        "specialties": [
+          "Genetics"
+        ],
+        "specialty": "Genetics",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "M,Sc KMC, Manipal",
+        "photo": "/doctor-images/000317.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000317"
+      },
+      {
+        "id": "000350",
+        "name": "Dr. Sai Sushmitha",
+        "designation": "Consultant – Physiotherapy",
+        "specialties": [
+          "Physiotherapy"
+        ],
+        "specialty": "Physiotherapy",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "BPT",
+        "photo": "/doctor-images/000350.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000350"
+      },
+      {
+        "id": "000049",
+        "name": "Dr. Vikram A",
+        "designation": "Consultant Psychiatrist",
+        "specialties": [
+          "Psychiatry"
+        ],
+        "specialty": "Psychiatry",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS, DPM",
+        "photo": "/doctor-images/000049.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000049"
+      },
+      {
+        "id": "000395",
+        "name": "Dr. Niranjan",
+        "designation": "Consultant – Pulmonology",
+        "specialties": [
+          "Pulmonology"
+        ],
+        "specialty": "Pulmonology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,DNB(Respiratory Medicine)",
+        "photo": "",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000395"
+      },
+      {
+        "id": "000380",
+        "name": "Dr. Surya Prakash",
+        "designation": "Consultant – Gastroenterology",
+        "specialties": [
+          "Gastroenterology"
+        ],
+        "specialty": "Gastroenterology",
+        "locations": [
+          "Madinaguda"
+        ],
+        "hospital_ids": [
+          "001001001000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MD, DM (Gastroenterology)",
+        "photo": "",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000380"
+      },
+      {
+        "id": "000352",
+        "name": "Dr. Vamshikrishna Maddineni",
+        "designation": "Consultant Radiologist",
+        "specialties": [
+          "Radiology"
+        ],
+        "specialty": "Radiology",
+        "locations": [
+          "Madinaguda",
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001001000",
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001001000",
+        "qualifications": "MBBS,MD",
+        "photo": "/doctor-images/000352.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000352"
+      }
+    ],
+    "Nallagandla": [
+      {
+        "id": "000085",
+        "name": "Dr. Vishnuchand Zampani",
+        "designation": "Consultant Physician",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, DNB, FAMILY MEDICINE",
+        "photo": "/doctor-images/000085.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000085"
+      },
+      {
+        "id": "000347",
+        "name": "Dr. Nihar Meshram",
+        "designation": "Consultant Physician",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, DNB (INTERNAL MEDICINE) CERTIFIED IN ADVANCES IN DIABETOLOGY (RCP, UK) HEART FAILURE (ACC,USA)",
+        "photo": "/doctor-images/000347.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000347"
+      },
+      {
+        "id": "000255",
+        "name": "Dr. Harshini Makala",
+        "designation": "Consultant – General Medicine",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, MD INTERNAL MEDICINE",
+        "photo": "/doctor-images/000255.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000255"
+      },
+      {
+        "id": "000103",
+        "name": "Dr. Jayasri K",
+        "designation": "Consultant Obstetrician & Gynecologist",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, MS",
+        "photo": "/doctor-images/000103.jpg",
+        "overview": "",
+        "expertise": "General Medicine",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000103"
+      },
+      {
+        "id": "000349",
+        "name": "Dr. Divya Eluri",
+        "designation": "Consultant Obstetrician & Gynecologist",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,MS",
+        "photo": "/doctor-images/000349.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000349"
+      },
+      {
+        "id": "000361",
+        "name": "Dr. Koya Satya Sri",
+        "designation": "Consultant – Obstetrics & Gynaecology",
+        "specialties": [
+          "Obstetrics & Gynaecology"
+        ],
+        "specialty": "Obstetrics & Gynaecology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, MS, DNB",
+        "photo": "/doctor-images/000361.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000361"
+      },
+      {
+        "id": "000318",
+        "name": "Dr. K Venkata Priyanka",
+        "designation": "Consultant Fetal Medicine, Obstetrics and Gynecology",
+        "specialties": [
+          "Fetal Medicine"
+        ],
+        "specialty": "Fetal Medicine",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, MS",
+        "photo": "/doctor-images/000318.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000318"
+      },
+      {
+        "id": "000040",
+        "name": "Dr. Mirza Nizam Baig",
+        "designation": "Sr. Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, DCH",
+        "photo": "/doctor-images/000040.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000040"
+      },
+      {
+        "id": "000042",
+        "name": "Dr. Prathyusha Jevaji",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, DCH, DNB",
+        "photo": "/doctor-images/000042.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000042"
+      },
+      {
+        "id": "000299",
+        "name": "Dr. I V N Kiranmaye",
+        "designation": "Consultant Neonatologist & Pediatrician",
+        "specialties": [
+          "Neonatology"
+        ],
+        "specialty": "Neonatology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,DCH,DNB Pediatrics, IAP Fellowship in Neonatology",
+        "photo": "/doctor-images/000299.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000299"
+      },
+      {
+        "id": "000175",
+        "name": "Dr. Mounika Kakollu",
+        "designation": "Consultant Neonatologist & Pediatrician",
+        "specialties": [
+          "Neonatology"
+        ],
+        "specialty": "Neonatology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,MD,FELLOWSHIP IN NEONATOLOGY",
+        "photo": "/doctor-images/000175.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000175"
+      },
+      {
+        "id": "000156",
+        "name": "Dr. Swathi Guttikonda",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, DNB",
+        "photo": "/doctor-images/000156.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000156"
+      },
+      {
+        "id": "000238",
+        "name": "Dr. D Sandeep",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,DCH,DMC/R/15791",
+        "photo": "/doctor-images/000238.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000238"
+      },
+      {
+        "id": "000313",
+        "name": "Dr. U.pooja",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, MD",
+        "photo": "/doctor-images/000313.jpg",
+        "overview": "Dr. U. Pooja is a dedicated and compassionate Paediatrician with 4 years of clinical experience in delivering comprehensive healthcare to infants, children, and adolescents. She completed her MBBS (2012–2018) and MD in Paediatrics (2019–2022) from Malla reddy Institute of Medical Sciences, where she",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000313"
+      },
+      {
+        "id": "000241",
+        "name": "Dr. Aravind Meka",
+        "designation": "Consultant Pediatrician",
+        "specialties": [
+          "Paediatrics"
+        ],
+        "specialty": "Paediatrics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "M.D.PEDIATRICS",
+        "photo": "/doctor-images/000241.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000241"
+      },
+      {
+        "id": "000370",
+        "name": "Dr. G K Shravani",
+        "designation": "Consultant Pediatric Neurologist",
+        "specialties": [
+          "Neurology"
+        ],
+        "specialty": "Neurology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,DCH,DNB(Pediatric) Fellowship in Pediatric Neurology",
+        "photo": "/doctor-images/000370.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000370"
+      },
+      {
+        "id": "000327",
+        "name": "Dr. Sreekanth Gorre",
+        "designation": "Consultant General & Laparoscopic Surgeon",
+        "specialties": [
+          "General & Laproscopic Surgery"
+        ],
+        "specialty": "General & Laproscopic Surgery",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,MS (General Surgery)",
+        "photo": "/doctor-images/000327.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000327"
+      },
+      {
+        "id": "000034",
+        "name": "Dr. Chandra Kiran, M",
+        "designation": "Consultant Orthopaedic Surgeon",
+        "specialties": [
+          "Orthopaedics"
+        ],
+        "specialty": "Orthopaedics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS, MS(ORTHO), FELLOWSHIP IN JOINT REPLACEMENT",
+        "photo": "/doctor-images/000034.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000034"
+      },
+      {
+        "id": "000294",
+        "name": "Dr. K.sridhar Reddy",
+        "designation": "Consultant Orthopaedic Surgeon",
+        "specialties": [
+          "Orthopaedics"
+        ],
+        "specialty": "Orthopaedics",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "M.S Orthopedic Surgery & Joint Replacement Surgery",
+        "photo": "/doctor-images/000294.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000294"
+      },
+      {
+        "id": "000131",
+        "name": "Dr. Harsha Vardhan Reddy K",
+        "designation": "Consultant Cardiologist",
+        "specialties": [
+          "Cardiology"
+        ],
+        "specialty": "Cardiology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MD, DM",
+        "photo": "/doctor-images/000131.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000131"
+      },
+      {
+        "id": "000330",
+        "name": "Dr. Sunil Chowdary.m",
+        "designation": "Consultant Neurologist",
+        "specialties": [
+          "Neurology"
+        ],
+        "specialty": "Neurology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,MD (Gen Med), DM (Neurology)",
+        "photo": "/doctor-images/000330.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000330"
+      },
+      {
+        "id": "000007",
+        "name": "Dr. Ravi Gurram",
+        "designation": "Consultant Prosthodontist & Implantologist",
+        "specialties": [
+          "Dental"
+        ],
+        "specialty": "Dental",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "BDS, MDS",
+        "photo": "/doctor-images/000007.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000007"
+      },
+      {
+        "id": "000051",
+        "name": "Dr. Rita Roy",
+        "designation": "Consultant Psychologist",
+        "specialties": [
+          "Psychology"
+        ],
+        "specialty": "Psychology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "M.Phil (Clinical Psychology), PGDPC",
+        "photo": "/doctor-images/000051.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000051"
+      },
+      {
+        "id": "000155",
+        "name": "Dr. B.manoj Kumar",
+        "designation": "Chief Anesthesiologist & Intensivist",
+        "specialties": [
+          "Anaesthesiology"
+        ],
+        "specialty": "Anaesthesiology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,DNB,FCAI,EDAIC",
+        "photo": "/doctor-images/000155.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000155"
+      },
+      {
+        "id": "000290",
+        "name": "Dr. A. Shalini",
+        "designation": "Consultant Fetal Medicine, Obstetrics and Gynecology",
+        "specialties": [
+          "Fetal Medicine"
+        ],
+        "specialty": "Fetal Medicine",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,MS",
+        "photo": "/doctor-images/000290.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000290"
+      },
+      {
+        "id": "000047",
+        "name": "Dr. Smaranika Das",
+        "designation": "Consultant Physiotherapist & Yogatherapist",
+        "specialties": [
+          "Physiotherapy"
+        ],
+        "specialty": "Physiotherapy",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MIAP, MIAFT, D. ACU.",
+        "photo": "/doctor-images/000047.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000047"
+      },
+      {
+        "id": "000352",
+        "name": "Dr. Vamshikrishna Maddineni",
+        "designation": "Consultant Radiologist",
+        "specialties": [
+          "Radiology"
+        ],
+        "specialty": "Radiology",
+        "locations": [
+          "Nallagandla"
+        ],
+        "hospital_ids": [
+          "001001002000"
+        ],
+        "primary_hospital_id": "001001002000",
+        "qualifications": "MBBS,MD",
+        "photo": "/doctor-images/000352.png",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000352"
+      }
+    ],
+    "Zaheerabad": [
+      {
+        "id": "000022",
+        "name": "Dr. Krishna Prasad Anne",
+        "designation": "Chief Consultant Physician",
+        "specialties": [
+          "General Medicine"
+        ],
+        "specialty": "General Medicine",
+        "locations": [
+          "Zaheerabad"
+        ],
+        "hospital_ids": [
+          "001001006000"
+        ],
+        "primary_hospital_id": "001001006000",
+        "qualifications": "MBBS, MD",
+        "photo": "/doctor-images/000022.jpg",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000022"
+      }
+    ],
+    "Guntur": [
+      {
+        "id": "000363",
+        "name": "Dr. Kola Praveen Kumar",
+        "designation": "Consultant – General Surgery",
+        "specialties": [
+          "General Surgery"
+        ],
+        "specialty": "General Surgery",
+        "locations": [
+          "Guntur"
+        ],
+        "hospital_ids": [
+          "001001007000"
+        ],
+        "primary_hospital_id": "001001007000",
+        "qualifications": "MBBS., MS (Gen.Surgery), FMAS, FIAGES, FISCP",
+        "photo": "",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000363"
+      },
+      {
+        "id": "000364",
+        "name": "Dr. Naraparaju Nanditha",
+        "designation": "Consultant – ENT",
+        "specialties": [
+          "ENT"
+        ],
+        "specialty": "ENT",
+        "locations": [
+          "Guntur"
+        ],
+        "hospital_ids": [
+          "001001007000"
+        ],
+        "primary_hospital_id": "001001007000",
+        "qualifications": "MBBS., MS (ENT)",
+        "photo": "",
+        "overview": "",
+        "expertise": "",
+        "booking_url": "https://pranaamhospitals.com/hospital-visit?doctorid=000364"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "003",
+      "name": "Cardiology"
+    },
+    {
+      "id": "020",
+      "name": "Dental"
+    },
+    {
+      "id": "017",
+      "name": "Dermatology"
+    },
+    {
+      "id": "021",
+      "name": "Dietetics"
+    },
+    {
+      "id": "022",
+      "name": "Endocrinology"
+    },
+    {
+      "id": "013",
+      "name": "ENT"
+    },
+    {
+      "id": "023",
+      "name": "Gastroenterology"
+    },
+    {
+      "id": "024",
+      "name": "General & Laproscopic Surgery"
+    },
+    {
+      "id": "025",
+      "name": "General Medicine"
+    },
+    {
+      "id": "026",
+      "name": "Nephrology"
+    },
+    {
+      "id": "027",
+      "name": "Neurology"
+    },
+    {
+      "id": "028",
+      "name": "Obstetrics & Gynaecology"
+    },
+    {
+      "id": "039",
+      "name": "Ophthalmology"
+    },
+    {
+      "id": "015",
+      "name": "Orthopaedics"
+    },
+    {
+      "id": "029",
+      "name": "Paediatric Surgery"
+    },
+    {
+      "id": "030",
+      "name": "Paediatrics"
+    },
+    {
+      "id": "032",
+      "name": "Physiotherapy"
+    },
+    {
+      "id": "033",
+      "name": "Plastic Surgery"
+    },
+    {
+      "id": "034",
+      "name": "Psychiatry"
+    },
+    {
+      "id": "035",
+      "name": "Psychology"
+    },
+    {
+      "id": "066",
+      "name": "Pulmonology"
+    },
+    {
+      "id": "038",
+      "name": "Urology & Andrology"
+    }
+  ],
+  "branches": [
+    {
+      "id": "madinaguda",
+      "hospital_id": "001001001000",
+      "name": "Madinaguda Branch (Flagship)",
+      "short_name": "Madinaguda",
+      "address": "1-58/6/40 & 41, Mythri Nagar, Madinaguda, Miyapur, Hyderabad – 500050",
+      "phone": "+91 40 2304 2777",
+      "mobile": "+91 99660 60000",
+      "email": "info@pranaamhospitals.in",
+      "hours": "Open 24x7",
+      "image": "https://pranaamhospitals.com/wp-content/uploads/2026/05/PranaamBuilding.webp"
+    },
+    {
+      "id": "nallagandla",
+      "hospital_id": "001001002000",
+      "name": "Nallagandla Branch",
+      "short_name": "Nallagandla",
+      "address": "Survey No. 369, Kanchi Gachibowli Road, Nallagandla, Hyderabad – 500019",
+      "phone": "+91 91212 42844",
+      "mobile": "+91 99660 60000",
+      "email": "info@pranaamhospitals.in",
+      "hours": "Open 24x7",
+      "image": "https://pranaamhospitals.com/wp-content/uploads/2026/05/NallagandlaHospitalBuilding.webp"
+    },
+    {
+      "id": "zaheerabad",
+      "hospital_id": "001001006000",
+      "name": "Zaheerabad Branch",
+      "short_name": "Zaheerabad",
+      "address": "Platinum Pride Commercial Complex, Mogadampally Cross Road, Zaheerabad – 502220",
+      "phone": "+91 77998 28844",
+      "mobile": "+91 99660 60000",
+      "email": "info@pranaamhospitals.in",
+      "hours": "Open 24x7",
+      "image": "https://pranaamhospitals.com/wp-content/uploads/2026/05/zaheerabad-branch.webp"
+    },
+    {
+      "id": "guntur",
+      "hospital_id": "001001007000",
+      "name": "Guntur Branch",
+      "short_name": "Guntur",
+      "address": "Palakaluru Rd, Peda Palakaluru, Guntur, Andhra Pradesh – 522009",
+      "phone": "+91 77998 18844",
+      "mobile": "+91 99660 60000",
+      "email": "info@pranaamhospitals.in",
+      "hours": "Open 24x7",
+      "image": "https://pranaamhospitals.com/wp-content/uploads/2026/06/Gunture-1.png"
+    }
+  ],
+  "packages": [
+    {
+      "id": "HEA478",
+      "title": "Basic Health Checkup (General Medicine)",
+      "price": "₹2,999",
+      "cost_num": 2999,
+      "branch": "Madinaguda",
+      "description": "12 diagnostic tests included · Madinaguda Branch",
+      "tests": [
+        "Blood Grouping & Rh Typing",
+        "Blood Urea",
+        "Complete Blood Picture",
+        "Complete Urine Examination",
+        "Fasting Blood Sugar",
+        "Hba1C"
+      ],
+      "total_tests": 12
+    },
+    {
+      "id": "HEA661",
+      "title": "Paediatric Advanced Health Check Up",
+      "price": "₹4,499",
+      "cost_num": 4499,
+      "branch": "Madinaguda",
+      "description": "18 diagnostic tests included · Madinaguda Branch",
+      "tests": [
+        "Blood Grouping & Rh Typing",
+        "Blood Urea",
+        "Complete Blood Picture",
+        "Complete Urine Examination",
+        "Dental Consultation",
+        "Dietician Charges"
+      ],
+      "total_tests": 18
+    },
+    {
+      "id": "HEA662",
+      "title": "General Health Check Up",
+      "price": "₹4,850",
+      "cost_num": 4850,
+      "branch": "Madinaguda",
+      "description": "20 diagnostic tests included · Madinaguda Branch",
+      "tests": [
+        "Blood Grouping & Rh Typing",
+        "Blood Urea",
+        "Blood Urea Nitrogen",
+        "Complete Urine Examination",
+        "Dietician Charges",
+        "Ecg"
+      ],
+      "total_tests": 20
+    },
+    {
+      "id": "MIC1135",
+      "title": "Allergy Fruits Food Panel",
+      "price": "₹5,650",
+      "cost_num": 5650,
+      "branch": "Madinaguda",
+      "description": "4 diagnostic tests included · Madinaguda Branch",
+      "tests": [
+        "Absolute Eosinophil Count",
+        "Complete Blood Picture",
+        "Ige",
+        "Pulmonary Function Test"
+      ],
+      "total_tests": 4
+    },
+    {
+      "id": "HEC1231",
+      "title": "Cardiac Profile Advance",
+      "price": "₹6,230",
+      "cost_num": 6230,
+      "branch": "Madinaguda",
+      "description": "20 diagnostic tests included · Madinaguda Branch",
+      "tests": [
+        "2D Echocardiography",
+        "Blood Urea",
+        "Cardiologist Consultation",
+        "Complete Urine Examination",
+        "Dietician Charges",
+        "Ecg"
+      ],
+      "total_tests": 20
+    },
+    {
+      "id": "HEC1229",
+      "title": "Master Health Checkup Male",
+      "price": "₹6,450",
+      "cost_num": 6450,
+      "branch": "Madinaguda",
+      "description": "22 diagnostic tests included · Madinaguda Branch",
+      "tests": [
+        "2D Echocardiography",
+        "Blood Grouping & Rh Typing",
+        "Blood Urea",
+        "Blood Urea Nitrogen",
+        "Complete Urine Examination",
+        "Dietician Charges"
+      ],
+      "total_tests": 22
+    }
+  ],
+  "branch_packages": {
+    "Madinaguda": [
+      {
+        "id": "HEA478",
+        "title": "Basic Health Checkup (General Medicine)",
+        "price": "₹2,999",
+        "cost_num": 2999,
+        "branch": "Madinaguda",
+        "description": "12 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Fasting Blood Sugar",
+          "Hba1C"
+        ],
+        "total_tests": 12
+      },
+      {
+        "id": "HEA661",
+        "title": "Paediatric Advanced Health Check Up",
+        "price": "₹4,499",
+        "cost_num": 4499,
+        "branch": "Madinaguda",
+        "description": "18 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Dental Consultation",
+          "Dietician Charges"
+        ],
+        "total_tests": 18
+      },
+      {
+        "id": "HEA662",
+        "title": "General Health Check Up",
+        "price": "₹4,850",
+        "cost_num": 4850,
+        "branch": "Madinaguda",
+        "description": "20 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges",
+          "Ecg"
+        ],
+        "total_tests": 20
+      },
+      {
+        "id": "MIC1135",
+        "title": "Allergy Fruits Food Panel",
+        "price": "₹5,650",
+        "cost_num": 5650,
+        "branch": "Madinaguda",
+        "description": "4 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Absolute Eosinophil Count",
+          "Complete Blood Picture",
+          "Ige",
+          "Pulmonary Function Test"
+        ],
+        "total_tests": 4
+      },
+      {
+        "id": "HEC1231",
+        "title": "Cardiac Profile Advance",
+        "price": "₹6,230",
+        "cost_num": 6230,
+        "branch": "Madinaguda",
+        "description": "20 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "2D Echocardiography",
+          "Blood Urea",
+          "Cardiologist Consultation",
+          "Complete Urine Examination",
+          "Dietician Charges",
+          "Ecg"
+        ],
+        "total_tests": 20
+      },
+      {
+        "id": "HEC1229",
+        "title": "Master Health Checkup Male",
+        "price": "₹6,450",
+        "cost_num": 6450,
+        "branch": "Madinaguda",
+        "description": "22 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "2D Echocardiography",
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges"
+        ],
+        "total_tests": 22
+      },
+      {
+        "id": "MIC1131",
+        "title": "Allergy Rhinitis/Asthma/Inhalant Mini Panel",
+        "price": "₹6,600",
+        "cost_num": 6600,
+        "branch": "Madinaguda",
+        "description": "4 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Absolute Eosinophil Count",
+          "Complete Blood Picture",
+          "Ige",
+          "Pulmonary Function Test"
+        ],
+        "total_tests": 4
+      },
+      {
+        "id": "MIC1132",
+        "title": "Allergy Veg Food Panel",
+        "price": "₹6,600",
+        "cost_num": 6600,
+        "branch": "Madinaguda",
+        "description": "4 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Absolute Eosinophil Count",
+          "Complete Blood Picture",
+          "Ige",
+          "Pulmonary Function Test"
+        ],
+        "total_tests": 4
+      },
+      {
+        "id": "MIC1130",
+        "title": "Allery Eczema Mini Panel",
+        "price": "₹6,600",
+        "cost_num": 6600,
+        "branch": "Madinaguda",
+        "description": "4 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Absolute Eosinophil Count",
+          "Complete Blood Picture",
+          "Ige",
+          "Pulmonary Function Test"
+        ],
+        "total_tests": 4
+      },
+      {
+        "id": "HEC1230",
+        "title": "Master Health Checkup Female",
+        "price": "₹7,750",
+        "cost_num": 7750,
+        "branch": "Madinaguda",
+        "description": "24 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "2D Echocardiography",
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges"
+        ],
+        "total_tests": 24
+      },
+      {
+        "id": "HEC1242",
+        "title": "Advance Executive Health Checkup Men (General Medicine)",
+        "price": "₹7,999",
+        "cost_num": 7999,
+        "branch": "Madinaguda",
+        "description": "22 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Carcino Embryonic Antigen",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Ecg"
+        ],
+        "total_tests": 22
+      },
+      {
+        "id": "HEC1251",
+        "title": "Advance Executive Health Checkup Women (General Medicine)",
+        "price": "₹7,999",
+        "cost_num": 7999,
+        "branch": "Madinaguda",
+        "description": "21 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Ca - 125",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Ecg"
+        ],
+        "total_tests": 21
+      },
+      {
+        "id": "MIC1128",
+        "title": "Allergy Pediatric Panel",
+        "price": "₹8,050",
+        "cost_num": 8050,
+        "branch": "Madinaguda",
+        "description": "4 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Absolute Eosinophil Count",
+          "Complete Blood Picture",
+          "Ige",
+          "Pulmonary Function Test"
+        ],
+        "total_tests": 4
+      },
+      {
+        "id": "MIC1134",
+        "title": "Allergy Veg+ Non Veg Foodmaxi Panel",
+        "price": "₹9,350",
+        "cost_num": 9350,
+        "branch": "Madinaguda",
+        "description": "4 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Absolute Eosinophil Count",
+          "Complete Blood Picture",
+          "Ige",
+          "Pulmonary Function Test"
+        ],
+        "total_tests": 4
+      },
+      {
+        "id": "HEC1249",
+        "title": "Comprehensive Gastroenterological Health Checkup",
+        "price": "₹11,999",
+        "cost_num": 11999,
+        "branch": "Madinaguda",
+        "description": "7 diagnostic tests included · Madinaguda Branch",
+        "tests": [
+          "Colonoscopy Under Sedation",
+          "Gastroenterologist Consultation",
+          "Hbsag -Hepacard",
+          "Hcv Elisa",
+          "Hiv Test- Tridot",
+          "Pre-Anaesthesia Checkup"
+        ],
+        "total_tests": 7
+      }
+    ],
+    "Nallagandla": [
+      {
+        "id": "HEA478",
+        "title": "Basic Health Checkup (General Medicine)",
+        "price": "₹2,500",
+        "cost_num": 2500,
+        "branch": "Nallagandla",
+        "description": "12 diagnostic tests included · Nallagandla Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Fasting Blood Sugar",
+          "Hba1C"
+        ],
+        "total_tests": 12
+      },
+      {
+        "id": "HEA661",
+        "title": "Paediatric Advanced Health Check Up",
+        "price": "₹3,500",
+        "cost_num": 3500,
+        "branch": "Nallagandla",
+        "description": "18 diagnostic tests included · Nallagandla Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Dental Consultation",
+          "Dietician Charges"
+        ],
+        "total_tests": 18
+      },
+      {
+        "id": "HEA662",
+        "title": "General Health Check Up",
+        "price": "₹4,850",
+        "cost_num": 4850,
+        "branch": "Nallagandla",
+        "description": "20 diagnostic tests included · Nallagandla Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges",
+          "Ecg"
+        ],
+        "total_tests": 20
+      },
+      {
+        "id": "HEC1231",
+        "title": "Cardiac Profile Advance",
+        "price": "₹6,230",
+        "cost_num": 6230,
+        "branch": "Nallagandla",
+        "description": "20 diagnostic tests included · Nallagandla Branch",
+        "tests": [
+          "2D Echocardiography",
+          "Blood Urea",
+          "Cardiologist Consultation",
+          "Complete Urine Examination",
+          "Dietician Charges",
+          "Ecg"
+        ],
+        "total_tests": 20
+      },
+      {
+        "id": "HEC1229",
+        "title": "Master Health Checkup Male",
+        "price": "₹6,450",
+        "cost_num": 6450,
+        "branch": "Nallagandla",
+        "description": "22 diagnostic tests included · Nallagandla Branch",
+        "tests": [
+          "2D Echocardiography",
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges"
+        ],
+        "total_tests": 22
+      },
+      {
+        "id": "HEC1230",
+        "title": "Master Health Checkup Female",
+        "price": "₹7,750",
+        "cost_num": 7750,
+        "branch": "Nallagandla",
+        "description": "24 diagnostic tests included · Nallagandla Branch",
+        "tests": [
+          "2D Echocardiography",
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges"
+        ],
+        "total_tests": 24
+      }
+    ],
+    "Zaheerabad": [
+      {
+        "id": "HEA662",
+        "title": "General Health Check Up",
+        "price": "₹1,600",
+        "cost_num": 1600,
+        "branch": "Zaheerabad",
+        "description": "20 diagnostic tests included · Zaheerabad Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Blood Urea Nitrogen",
+          "Complete Urine Examination",
+          "Dietician Charges",
+          "Ecg"
+        ],
+        "total_tests": 20
+      },
+      {
+        "id": "HEA478",
+        "title": "Basic Health Checkup (General Medicine)",
+        "price": "₹2,600",
+        "cost_num": 2600,
+        "branch": "Zaheerabad",
+        "description": "12 diagnostic tests included · Zaheerabad Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Fasting Blood Sugar",
+          "Hba1C"
+        ],
+        "total_tests": 12
+      },
+      {
+        "id": "HEA661",
+        "title": "Paediatric Advanced Health Check Up",
+        "price": "₹3,500",
+        "cost_num": 3500,
+        "branch": "Zaheerabad",
+        "description": "18 diagnostic tests included · Zaheerabad Branch",
+        "tests": [
+          "Blood Grouping & Rh Typing",
+          "Blood Urea",
+          "Complete Blood Picture",
+          "Complete Urine Examination",
+          "Dental Consultation",
+          "Dietician Charges"
+        ],
+        "total_tests": 18
+      }
+    ],
+    "Guntur": []
+  }
+}
