@@ -179,6 +179,11 @@ async def _build_local_express_for_text(user_text: str) -> str:
                 '$/booking/patientAge = ""\n'
                 '$/booking/gender = ["Female"]\n'
                 '$/booking/notes = ""\n'
+                '$/booking/hmsAccessToken = ""\n'
+                '$/booking/hmsPatientId = ""\n'
+                '$/booking/hmsUserId = ""\n'
+                '$/booking/hmsMode = ""\n'
+                '$/booking/hmsOtpVerified = ""\n'
                 f"root = AppointmentBookingForm({_escape_express(direct_doc['id'])}, {_escape_express(doc_branch)})\n"
                 "</a2ui>"
             )
@@ -241,6 +246,11 @@ async def _build_local_express_for_text(user_text: str) -> str:
             '$/booking/patientAge = ""\n'
             '$/booking/gender = ["Female"]\n'
             '$/booking/notes = ""\n'
+            '$/booking/hmsAccessToken = ""\n'
+            '$/booking/hmsPatientId = ""\n'
+            '$/booking/hmsUserId = ""\n'
+            '$/booking/hmsMode = ""\n'
+            '$/booking/hmsOtpVerified = ""\n'
             f'root = AppointmentBookingForm("", {_escape_express(chosen_branch)})\n'
             "</a2ui>"
         )
@@ -384,6 +394,11 @@ async def _handle_action_to_express(action: dict[str, Any]) -> str:
             '$/booking/patientAge = ""\n'
             '$/booking/gender = ["Female"]\n'
             '$/booking/notes = ""\n'
+            '$/booking/hmsAccessToken = ""\n'
+            '$/booking/hmsPatientId = ""\n'
+            '$/booking/hmsUserId = ""\n'
+            '$/booking/hmsMode = ""\n'
+            '$/booking/hmsOtpVerified = ""\n'
             f"root = AppointmentBookingForm({_escape_express(doc_id)}, {_escape_express(branch)})\n"
             "</a2ui>"
         )
@@ -424,12 +439,110 @@ async def _handle_action_to_express(action: dict[str, Any]) -> str:
         patient_name = _first(ctx.get("patientName"), "Patient")
         patient_phone = _first(ctx.get("patientPhone"), "")
         patient_age = _first(ctx.get("patientAge"), "")
+        gender = _first(ctx.get("gender"), "Male")
         notes = _first(ctx.get("notes"), "")
 
+        hms_access_token = _first(ctx.get("hmsAccessToken"), "")
+        hms_patient_id = _first(ctx.get("hmsPatientId"), "")
+        hms_user_id = _first(ctx.get("hmsUserId"), "")
+        hms_mode = _first(ctx.get("hmsMode"), "existing")
+        hms_verified = _first(ctx.get("hmsOtpVerified"), "").lower() in ("true", "1", "yes")
+
+        # Live Pranaam HMS booking (creates real OPD appointment + triggers official Pranaam SMS!)
+        if booking_kind == "appointment" and doc and hms_verified:
+            hms_res = await kb.hms_create_appointment(
+                doctor_id=doc["id"],
+                doctor_name=doctor_name,
+                branch_name=branch,
+                consult_type=consult_type,
+                appt_date=appt_date,
+                slot_label=slot,
+                patient_name=patient_name,
+                patient_phone=patient_phone,
+                patient_age=patient_age,
+                gender=gender,
+                access_token=hms_access_token,
+                mr_no=hms_patient_id,
+                user_id=hms_user_id,
+                hms_mode=hms_mode,
+            )
+            if hms_res.get("ok"):
+                ref_id = str(hms_res.get("appointment_no") or _new_booking_ref())
+                mr_no = str(hms_res.get("mr_no") or hms_patient_id)
+                amt = hms_res.get("amount") or 0
+                fee_label = f"₹{int(amt):,} · Pay at Hospital" if amt else "Pay at Hospital"
+                final_token = str(hms_res.get("access_token") or hms_access_token)
+                BOOKINGS.append(
+                    {
+                        "ref_id": ref_id,
+                        "hms_live": True,
+                        "mr_no": mr_no,
+                        "booking_kind": booking_kind,
+                        "doctor_id": doc_id,
+                        "doctor_name": doctor_name,
+                        "branch": branch,
+                        "consult_type": consult_type,
+                        "date": appt_date,
+                        "slot": slot,
+                        "patient_name": patient_name,
+                        "patient_phone": patient_phone,
+                        "patient_age": patient_age,
+                        "notes": notes,
+                    }
+                )
+                return (
+                    f"All done! Your live Pranaam HMS appointment **{ref_id}** is confirmed and an official SMS has been sent to **{patient_phone}**.\n"
+                    "<a2ui>\n"
+                    f"root = BookingConfirmation("
+                    f"{_escape_express(ref_id)}, "
+                    f"{_escape_express(doctor_name)}, "
+                    f"{_escape_express(branch)}, "
+                    f"{_escape_express(consult_type)}, "
+                    f"{_escape_express(appt_date)}, "
+                    f"{_escape_express(slot)}, "
+                    f"{_escape_express(patient_name)}, "
+                    f"{_escape_express(patient_phone)}, "
+                    f"{_escape_express(patient_age)}, "
+                    f"{_escape_express(notes)}, "
+                    f"{_escape_express(mr_no)}, "
+                    f"{_escape_express(fee_label)}, "
+                    f"true, "
+                    f"{_escape_express(final_token)}, "
+                    f'""'
+                    f")\n"
+                    "</a2ui>"
+                )
+            else:
+                err_msg = str(hms_res.get("error") or "Pranaam HMS could not complete this booking right now.")
+                return (
+                    f"We could not finalize your live HMS booking yet: **{err_msg}**\n"
+                    "<a2ui>\n"
+                    f"root = BookingConfirmation("
+                    f'"HMS-RETRY", '
+                    f"{_escape_express(doctor_name)}, "
+                    f"{_escape_express(branch)}, "
+                    f"{_escape_express(consult_type)}, "
+                    f"{_escape_express(appt_date)}, "
+                    f"{_escape_express(slot)}, "
+                    f"{_escape_express(patient_name)}, "
+                    f"{_escape_express(patient_phone)}, "
+                    f"{_escape_express(patient_age)}, "
+                    f"{_escape_express(notes)}, "
+                    f"{_escape_express(hms_patient_id)}, "
+                    f'"Not Charged", '
+                    f"false, "
+                    f'"", '
+                    f"{_escape_express(f'⚠️ Live HMS booking did not complete ({err_msg}). No SMS was sent. Please try another slot or call +91 99660 60000.')}"
+                    f")\n"
+                    "</a2ui>"
+                )
+
+        # Health Checkup Package or general booking request (non-OTP desk callback — honest messaging, never fake SMS)
         ref_id = _new_booking_ref()
         BOOKINGS.append(
             {
                 "ref_id": ref_id,
+                "hms_live": False,
                 "booking_kind": booking_kind,
                 "doctor_id": doc_id,
                 "doctor_name": doctor_name,
@@ -445,7 +558,7 @@ async def _handle_action_to_express(action: dict[str, Any]) -> str:
         )
 
         return (
-            f"All done! Your booking **{ref_id}** is confirmed and an SMS confirmation has been sent to **{patient_phone}**.\n"
+            f"Your booking request **{ref_id}** has been logged for **{patient_name}** ({patient_phone}).\n"
             "<a2ui>\n"
             f"root = BookingConfirmation("
             f"{_escape_express(ref_id)}, "
@@ -457,7 +570,31 @@ async def _handle_action_to_express(action: dict[str, Any]) -> str:
             f"{_escape_express(patient_name)}, "
             f"{_escape_express(patient_phone)}, "
             f"{_escape_express(patient_age)}, "
-            f"{_escape_express(notes)})\n"
+            f"{_escape_express(notes)}, "
+            f'"", "", false, "", '
+            f'"📞 Our Pranaam appointments desk will confirm this booking on your mobile — or call +91 99660 60000 directly."'
+            f")\n"
+            "</a2ui>"
+        )
+
+    if name == "cancel_hms_booking":
+        appt_no = str(ctx.get("appointmentNo") or "")
+        mr_no = str(ctx.get("mrNo") or "")
+        access_token = str(ctx.get("accessToken") or "")
+        doc_name = str(ctx.get("doctorName") or "your doctor")
+        branch = str(ctx.get("branch") or "Pranaam Hospitals")
+        res = await kb.hms_cancel_offline_appointment(appt_no, mr_no, access_token)
+        if res.get("ok"):
+            return (
+                f"Your live HMS appointment **{appt_no}** with **{doc_name}** ({branch}) has been **cancelled** and the slot is released.\n"
+                "<a2ui>\n"
+                "root = WelcomeLocationsGrid()\n"
+                "</a2ui>"
+            )
+        return (
+            f"Could not cancel **{appt_no}** automatically ({res.get('error', 'HMS error')}). Please call **+91 99660 60000** for immediate assistance.\n"
+            "<a2ui>\n"
+            "root = WelcomeLocationsGrid()\n"
             "</a2ui>"
         )
 

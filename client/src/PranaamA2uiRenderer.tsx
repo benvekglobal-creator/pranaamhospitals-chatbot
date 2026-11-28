@@ -31,6 +31,7 @@ import {
   HeartPulse,
   MapPin,
   Phone,
+  ShieldCheck,
   Sparkles,
   Stethoscope,
   User,
@@ -297,6 +298,161 @@ const SurfaceView = memo(function SurfaceView({ surface, onAction }: SurfaceView
   const [liveSlotOptions, setLiveSlotOptions] = useState<string[] | null>(null);
   const [slotsLoading, setSlotsLoading] = useState(false);
 
+  // Live Pranaam HMS OTP verification state (inline inside booking form)
+  const [otpStage, setOtpStage] = useState<'idle' | 'sending' | 'sent' | 'verifying' | 'verified'>('idle');
+  const [otpMode, setOtpMode] = useState<'existing' | 'signup'>('existing');
+  const [otpCode, setOtpCode] = useState('');
+  const [otpMsg, setOtpMsg] = useState('');
+  const [otpErr, setOtpErr] = useState('');
+  const [hmsPatients, setHmsPatients] = useState<Array<{ mr_no: string; name: string; age?: string; gender?: string }>>([]);
+  const [selectedMrNo, setSelectedMrNo] = useState('');
+  const [consultFeeLabel, setConsultFeeLabel] = useState('');
+
+  const fetchConsultFee = useCallback(async (doctorId: string, mrNo: string, branch: string, token: string) => {
+    if (!doctorId || !mrNo || mrNo === 'NEW') {
+      setConsultFeeLabel('');
+      return;
+    }
+    try {
+      const qs = new URLSearchParams({ doctor_id: doctorId, mr_no: mrNo, branch: branch || 'Madinaguda' });
+      const res = await fetch(`/api/hms/consultation-price?${qs.toString()}`, {
+        headers: token ? { Authorization: `Bearer ${token}` } : {},
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (data.ok && Number(data.consultation_charge) > 0) {
+        setConsultFeeLabel(`₹${Math.round(Number(data.consultation_charge)).toLocaleString('en-IN')} · Pay at Hospital`);
+      } else {
+        setConsultFeeLabel('Pay at Hospital');
+      }
+    } catch {
+      setConsultFeeLabel('');
+    }
+  }, []);
+
+  const handleSendOtp = useCallback(async () => {
+    const rawPhone = String(getByPath(dataModel, '/booking/patientPhone') || '');
+    const digits = rawPhone.replace(/\D/g, '').replace(/^91(?=\d{10}$)/, '');
+    if (!/^[6-9]\d{9}$/.test(digits)) {
+      setOtpErr('Enter a valid 10-digit Indian mobile number first.');
+      return;
+    }
+    setOtpErr('');
+    setFormError('');
+    setOtpStage('sending');
+    try {
+      const res = await fetch('/api/hms/send-otp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mobile: digits }),
+      });
+      const data = await res.json();
+      if (data.ok) {
+        setOtpMode(data.mode === 'signup' ? 'signup' : 'existing');
+        setOtpMsg(data.message || `OTP sent via Pranaam SMS to +91 ${digits}.`);
+        setOtpCode('');
+        setOtpStage('sent');
+      } else {
+        setOtpErr(data.error || 'Could not send OTP. Please try again.');
+        setOtpStage('idle');
+      }
+    } catch {
+      setOtpErr('Network error sending OTP. Please try again.');
+      setOtpStage('idle');
+    }
+  }, [dataModel]);
+
+  const applyHmsPatient = useCallback(
+    (
+      patient: { mr_no: string; name: string; age?: string; gender?: string } | null,
+      token: string,
+    ) => {
+      if (!patient) {
+        setSelectedMrNo('NEW');
+        setConsultFeeLabel('');
+        setDataModel((prev) => {
+          let next = setByPath(prev, '/booking/hmsPatientId', 'NEW');
+          next = setByPath(next, '/booking/patientName', '');
+          return next;
+        });
+        return;
+      }
+      setSelectedMrNo(patient.mr_no);
+      setDataModel((prev) => {
+        let next = setByPath(prev, '/booking/hmsPatientId', patient.mr_no);
+        next = setByPath(next, '/booking/patientName', patient.name);
+        if (patient.age) next = setByPath(next, '/booking/patientAge', patient.age);
+        if (patient.gender) {
+          const g = patient.gender.toUpperCase().startsWith('F')
+            ? 'Female'
+            : patient.gender.toUpperCase().startsWith('M')
+              ? 'Male'
+              : 'Child / Other';
+          next = setByPath(next, '/booking/gender', [g]);
+        }
+        const docId = String(getByPath(next, '/booking/doctorId') || '').trim();
+        const bRaw = getByPath(next, '/booking/branch');
+        const bName = Array.isArray(bRaw) ? String(bRaw[0] || 'Madinaguda') : String(bRaw || 'Madinaguda');
+        if (docId) {
+          void fetchConsultFee(docId, patient.mr_no, bName, token);
+        }
+        return next;
+      });
+    },
+    [fetchConsultFee],
+  );
+
+  const handleVerifyOtp = useCallback(async () => {
+    const rawPhone = String(getByPath(dataModel, '/booking/patientPhone') || '');
+    const digits = rawPhone.replace(/\D/g, '').replace(/^91(?=\d{10}$)/, '');
+    const cleanOtp = otpCode.replace(/\D/g, '');
+    if (cleanOtp.length < 4) {
+      setOtpErr('Enter the OTP received on your mobile SMS.');
+      return;
+    }
+    setOtpErr('');
+    setFormError('');
+    setOtpStage('verifying');
+    try {
+      const res = await fetch('/api/hms/verify-otp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ mobile: digits, otp: cleanOtp, mode: otpMode }),
+      });
+      const data = await res.json();
+      if (!data.ok) {
+        setOtpErr(data.error || 'Invalid OTP. Please check and try again.');
+        setOtpStage('sent');
+        return;
+      }
+      const token = String(data.access_token || '');
+      const userId = String(data.user_id || '');
+      const patients: Array<{ mr_no: string; name: string; age?: string; gender?: string }> =
+        Array.isArray(data.patients) ? data.patients : [];
+
+      setHmsPatients(patients);
+      setOtpStage('verified');
+      setOtpMsg(data.message || 'Mobile verified via Pranaam HMS!');
+
+      setDataModel((prev) => {
+        let next = setByPath(prev, '/booking/hmsAccessToken', token);
+        next = setByPath(next, '/booking/hmsUserId', userId);
+        next = setByPath(next, '/booking/hmsMode', data.mode || otpMode);
+        next = setByPath(next, '/booking/hmsOtpVerified', 'true');
+        return next;
+      });
+
+      if (patients.length > 0) {
+        applyHmsPatient(patients[0], token);
+      } else {
+        setSelectedMrNo('');
+      }
+    } catch {
+      setOtpErr('Network error verifying OTP. Please try again.');
+      setOtpStage('sent');
+    }
+  }, [applyHmsPatient, dataModel, otpCode, otpMode]);
+
   const refreshLiveSlots = useCallback(
     async (doctorId: string, branch: string, targetDate: string) => {
       if (!doctorId) return;
@@ -325,8 +481,22 @@ const SurfaceView = memo(function SurfaceView({ surface, onAction }: SurfaceView
   const updatePath = useCallback(
     (path: string, value: unknown) => {
       setFormError('');
+      if (path === '/booking/patientPhone') {
+        setOtpStage('idle');
+        setOtpCode('');
+        setOtpErr('');
+        setOtpMsg('');
+        setHmsPatients([]);
+        setSelectedMrNo('');
+        setConsultFeeLabel('');
+      }
       setDataModel((prev) => {
-        const next = setByPath(prev, path, value);
+        let next = setByPath(prev, path, value);
+        if (path === '/booking/patientPhone') {
+          next = setByPath(next, '/booking/hmsOtpVerified', '');
+          next = setByPath(next, '/booking/hmsAccessToken', '');
+          next = setByPath(next, '/booking/hmsPatientId', '');
+        }
         if (path === '/booking/date' || path === '/booking/branch') {
           const docId = String(getByPath(next, '/booking/doctorId') || '').trim();
           const bRaw = getByPath(next, '/booking/branch');
@@ -368,13 +538,22 @@ const SurfaceView = memo(function SurfaceView({ surface, onAction }: SurfaceView
         if (ev.name === 'confirm_booking') {
           const pname = String(resolvedCtx.patientName || '').trim();
           const phoneRaw = String(resolvedCtx.patientPhone || '').trim();
-          const digits = phoneRaw.replace(/\D/g, '');
-          if (pname.length < 2) {
-            setFormError("Please enter the patient's full name to confirm.");
+          const digits = phoneRaw.replace(/\D/g, '').replace(/^91(?=\d{10}$)/, '');
+          const docIdVal = String(resolvedCtx.doctorId || '').trim();
+          const bKind = String(resolvedCtx.bookingKind || 'appointment');
+          const isHmsDoctorAppt = bKind === 'appointment' && docIdVal !== '' && docIdVal !== 'general';
+          const otpOk = String(resolvedCtx.hmsOtpVerified || '').toLowerCase() === 'true';
+
+          if (!/^[6-9]\d{9}$/.test(digits)) {
+            setFormError('Please enter a valid 10-digit Indian mobile number to receive Pranaam SMS confirmation.');
             return;
           }
-          if (digits.length < 10) {
-            setFormError('Please enter a valid 10-digit mobile number to receive SMS confirmation.');
+          if (isHmsDoctorAppt && !otpOk) {
+            setFormError('Please tap "Send OTP" on your mobile number and verify the SMS OTP to confirm your live HMS booking.');
+            return;
+          }
+          if (pname.length < 2) {
+            setFormError("Please enter the patient's full name to confirm.");
             return;
           }
           setFormError('');
@@ -815,6 +994,10 @@ const SurfaceView = memo(function SurfaceView({ surface, onAction }: SurfaceView
         const isNotes = lowerLabel.includes('symptom') || lowerLabel.includes('reason');
         const inputType = isPhone ? 'tel' : 'text';
         const fieldId = `${surface.surfaceId}_${id}`;
+        const hasDoctorId = Boolean(String(getByPath(dataModel, '/booking/doctorId') || '').trim());
+        const enableLiveOtp = isPhone && path === '/booking/patientPhone' && hasDoctorId;
+        const phoneDigits = val.replace(/\D/g, '').replace(/^91(?=\d{10}$)/, '');
+        const hmsToken = String(getByPath(dataModel, '/booking/hmsAccessToken') || '');
 
         return (
           <div key={id} className="ph-field">
@@ -823,26 +1006,120 @@ const SurfaceView = memo(function SurfaceView({ surface, onAction }: SurfaceView
                 {label}
               </label>
             )}
-            <div className="ph-input-wrap">
-              {isPhone ? (
-                <Phone size={16} className="ph-input-icon" />
-              ) : isNotes ? (
-                <FileText size={16} className="ph-input-icon" />
-              ) : (
-                <User size={16} className="ph-input-icon" />
+            <div className={enableLiveOtp ? 'ph-phone-otp-row' : ''}>
+              <div className="ph-input-wrap" style={{ flex: 1 }}>
+                {isPhone ? (
+                  <Phone size={16} className="ph-input-icon" />
+                ) : isNotes ? (
+                  <FileText size={16} className="ph-input-icon" />
+                ) : (
+                  <User size={16} className="ph-input-icon" />
+                )}
+                <input
+                  id={fieldId}
+                  name={fieldId}
+                  type={inputType}
+                  className="ph-input"
+                  value={val}
+                  placeholder={placeholder}
+                  onChange={(e) => {
+                    if (path) updatePath(path, e.target.value);
+                  }}
+                />
+              </div>
+
+              {enableLiveOtp && otpStage !== 'verified' && (
+                <button
+                  type="button"
+                  className="ph-otp-send-btn"
+                  disabled={otpStage === 'sending' || phoneDigits.length < 10}
+                  onClick={() => void handleSendOtp()}
+                >
+                  {otpStage === 'sending'
+                    ? 'Sending…'
+                    : otpStage === 'sent' || otpStage === 'verifying'
+                      ? 'Resend OTP'
+                      : 'Send OTP'}
+                </button>
               )}
-              <input
-                id={fieldId}
-                name={fieldId}
-                type={inputType}
-                className="ph-input"
-                value={val}
-                placeholder={placeholder}
-                onChange={(e) => {
-                  if (path) updatePath(path, e.target.value);
-                }}
-              />
+
+              {enableLiveOtp && otpStage === 'verified' && (
+                <span className="ph-otp-verified-pill">
+                  <ShieldCheck size={13} />
+                  <span>Verified</span>
+                </span>
+              )}
             </div>
+
+            {enableLiveOtp && (otpStage === 'sent' || otpStage === 'verifying') && (
+              <div className="ph-otp-strip">
+                <div className="ph-otp-strip-row">
+                  <input
+                    type="text"
+                    inputMode="numeric"
+                    autoComplete="one-time-code"
+                    maxLength={6}
+                    className="ph-otp-input"
+                    placeholder="Enter SMS OTP"
+                    value={otpCode}
+                    onChange={(e) => setOtpCode(e.target.value.replace(/\D/g, '').slice(0, 6))}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') {
+                        e.preventDefault();
+                        void handleVerifyOtp();
+                      }
+                    }}
+                  />
+                  <button
+                    type="button"
+                    className="ph-otp-verify-btn"
+                    disabled={otpStage === 'verifying' || otpCode.length < 4}
+                    onClick={() => void handleVerifyOtp()}
+                  >
+                    {otpStage === 'verifying' ? 'Verifying…' : 'Verify OTP'}
+                  </button>
+                </div>
+                {otpMsg && <span className="ph-otp-hint">{otpMsg}</span>}
+              </div>
+            )}
+
+            {enableLiveOtp && otpStage === 'verified' && (
+              <div className="ph-otp-verified-box">
+                <div className="ph-otp-verified-top">
+                  <span className="ph-otp-ok-text">
+                    <CheckCircle2 size={12} />
+                    Live Pranaam HMS SMS Active
+                  </span>
+                  {consultFeeLabel && <span className="ph-fee-pill">{consultFeeLabel}</span>}
+                </div>
+                {hmsPatients.length > 0 && (
+                  <div className="ph-hms-patient-chips">
+                    {hmsPatients.map((p) => (
+                      <button
+                        key={p.mr_no}
+                        type="button"
+                        className={`ph-choice-chip ${selectedMrNo === p.mr_no ? 'active' : ''}`}
+                        onClick={() => applyHmsPatient(p, hmsToken)}
+                      >
+                        {selectedMrNo === p.mr_no && <Check size={11} />}
+                        <span>{p.name}</span>
+                      </button>
+                    ))}
+                    <button
+                      type="button"
+                      className={`ph-choice-chip ${selectedMrNo === 'NEW' ? 'active' : ''}`}
+                      onClick={() => applyHmsPatient(null, hmsToken)}
+                    >
+                      <span>+ New Patient</span>
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {enableLiveOtp && otpErr && (
+              <span className="ph-otp-error-text">{otpErr}</span>
+            )}
           </div>
         );
       }

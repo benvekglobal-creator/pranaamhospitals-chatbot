@@ -143,6 +143,8 @@ export default function App() {
         }
       } else if (action.name === 'confirm_booking') {
         label = `Confirmed for ${ctx.patientName || 'Patient'}`;
+      } else if (action.name === 'cancel_hms_booking') {
+        label = `Cancel · ${ctx.appointmentNo || 'Appointment'}`;
       } else if (action.name === 'filter_specialty') {
         label =
           ctx.specialty === 'Pediatrics'

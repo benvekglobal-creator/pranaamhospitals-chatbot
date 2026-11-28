@@ -597,6 +597,11 @@ def AppointmentBookingForm(doctor_id: str = "", branch: str = "Madinaguda") -> C
                                         "patientAge": DataBinding(path="/booking/patientAge"),
                                         "gender": DataBinding(path="/booking/gender"),
                                         "notes": DataBinding(path="/booking/notes"),
+                                        "hmsAccessToken": DataBinding(path="/booking/hmsAccessToken"),
+                                        "hmsPatientId": DataBinding(path="/booking/hmsPatientId"),
+                                        "hmsUserId": DataBinding(path="/booking/hmsUserId"),
+                                        "hmsMode": DataBinding(path="/booking/hmsMode"),
+                                        "hmsOtpVerified": DataBinding(path="/booking/hmsOtpVerified"),
                                     },
                                 )
                             ),
@@ -738,11 +743,16 @@ def BookingConfirmation(
     patient_phone: str,
     patient_age: str = "",
     notes: str = "",
+    mr_no: str = "",
+    fee_label: str = "",
+    hms_live: bool = False,
+    hms_access_token: str = "",
+    sms_status_note: str = "",
 ) -> Card:
-    """In-chat confirmed appointment ticket with SMS notice and pre-filled WhatsApp handoff.
+    """In-chat confirmed appointment ticket backed by live Pranaam HMS booking + official SMS.
 
     Args:
-        ref_id: Generated booking reference code.
+        ref_id: Generated or real live HMS appointment reference code.
         doctor_name: Doctor name or health package title.
         branch: Hospital branch name.
         consult_type: Hospital Visit, Video Consultation, or Home Sample Collection.
@@ -752,38 +762,78 @@ def BookingConfirmation(
         patient_phone: Patient's mobile number receiving SMS confirmation.
         patient_age: Optional patient age.
         notes: Optional symptoms or reason for visit.
+        mr_no: Optional Pranaam HMS Patient MR Number.
+        fee_label: Optional consultation fee label (e.g., '₹500 · Pay at Hospital').
+        hms_live: True if booked directly in Pranaam's live HMS with official SMS triggered.
+        hms_access_token: Optional verified HMS token enabling 1-click cancellation of Pay-at-Hospital test bookings.
+        sms_status_note: Optional explicit SMS / booking status message.
     """
-    patient_line = f"{patient_name}" + (f" ({patient_age})" if patient_age else "") + f" · {patient_phone}"
+    patient_line = (
+        f"{patient_name}"
+        + (f" ({patient_age})" if patient_age else "")
+        + (f" · MR# **{mr_no}**" if mr_no else "")
+        + f" · {patient_phone}"
+    )
     details_lines = [
         f"**Booking For:** {doctor_name}",
         f"**Mode & Branch:** {consult_type} · **Pranaam Hospitals, {branch}**",
         f"**Date & Time:** {appt_date} at {slot}",
         f"**Patient:** {patient_line}",
     ]
+    if fee_label:
+        details_lines.append(f"**Consultation Fee:** {fee_label}")
     if notes:
         details_lines.append(f"**Notes:** {notes}")
+
+    if hms_live:
+        heading = f"### ✓ Live HMS Booking Confirmed · {ref_id}"
+        footer_note = (
+            sms_status_note
+            or f"📲 **Official Pranaam Hospitals SMS confirmation** has been sent to **{patient_phone}**. For any queries, call **{kb.contacts['appointments_phone']}**."
+        )
+    else:
+        heading = f"### ✓ Booking Request Logged · {ref_id}"
+        footer_note = (
+            sms_status_note
+            or f"📞 Our Pranaam care desk will confirm your request on **{patient_phone}** — or call **{kb.contacts['appointments_phone']}** directly."
+        )
+
+    action_buttons: list = [
+        Button(
+            variant="primary",
+            child=Text(text="Book Another Appointment"),
+            action=Action(event=ActionEvent(name="show_locations", context={})),
+        ),
+    ]
+    if hms_live and mr_no and hms_access_token:
+        action_buttons.append(
+            Button(
+                variant="borderless",
+                child=Text(text="Cancel This Booking"),
+                action=Action(
+                    event=ActionEvent(
+                        name="cancel_hms_booking",
+                        context={
+                            "appointmentNo": ref_id,
+                            "mrNo": mr_no,
+                            "accessToken": hms_access_token,
+                            "doctorName": doctor_name,
+                            "branch": branch,
+                        },
+                    )
+                ),
+            )
+        )
 
     return Card(
         child=Column(
             children=[
-                Text(text=f"### ✓ Booking Confirmed · {ref_id}"),
+                Text(text=heading),
                 Divider(),
                 Text(text="\n".join(details_lines)),
-                Text(
-                    text=f"📲 **SMS confirmation** has been triggered to **{patient_phone}**. For any queries, call our appointments desk at **{kb.contacts['appointments_phone']}**.",
-                    variant="caption",
-                ),
+                Text(text=footer_note, variant="caption"),
                 Divider(),
-                Row(
-                    justify="start",
-                    children=[
-                        Button(
-                            variant="primary",
-                            child=Text(text="Book Another Appointment"),
-                            action=Action(event=ActionEvent(name="show_locations", context={})),
-                        ),
-                    ],
-                ),
+                Row(justify="start", children=action_buttons),
             ]
         )
     )

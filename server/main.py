@@ -87,6 +87,23 @@ class ChatRequest(BaseModel):
     action: dict[str, Any] | None = None
 
 
+class HmsSendOtpRequest(BaseModel):
+    mobile: str
+
+
+class HmsVerifyOtpRequest(BaseModel):
+    mobile: str
+    otp: str
+    mode: str = "existing"
+
+
+class HmsCancelRequest(BaseModel):
+    appointment_no: str
+    mr_no: str
+    access_token: str
+    remarks: str = "Cancelled by patient via Pranaam AI Concierge"
+
+
 class McpRequest(BaseModel):
     jsonrpc: str = "2.0"
     id: int | str | None = 1
@@ -172,6 +189,43 @@ async def get_live_slots(
     await kb.ensure_master_data_ready()
     result = await kb.fetch_live_doctor_slots(doctor_id=doctor_id, branch_name=branch, target_date=date)
     return {"ok": True, "doctor_id": doctor_id, "branch": branch, **result}
+
+
+@app.post("/api/hms/send-otp")
+async def hms_send_otp(req: HmsSendOtpRequest):
+    """Trigger a real Pranaam Hospitals SMS OTP to the patient's mobile number."""
+    return await kb.hms_send_otp(req.mobile)
+
+
+@app.post("/api/hms/verify-otp")
+async def hms_verify_otp(req: HmsVerifyOtpRequest):
+    """Verify the patient's Pranaam HMS SMS OTP and return registered MR profiles."""
+    return await kb.hms_verify_otp(req.mobile, req.otp, req.mode)
+
+
+@app.get("/api/hms/consultation-price")
+async def hms_consultation_price(
+    doctor_id: str = Query(...),
+    mr_no: str = Query(...),
+    branch: str = Query("Madinaguda"),
+    authorization: str | None = Header(default=None),
+):
+    """Fetch live consultation charge for a verified patient MR number & doctor."""
+    token = ""
+    if authorization and authorization.lower().startswith("bearer "):
+        token = authorization[7:].strip()
+    return await kb.hms_get_consultation_price(doctor_id=doctor_id, mr_no=mr_no, branch_name=branch, access_token=token)
+
+
+@app.post("/api/hms/cancel-appointment")
+async def hms_cancel_appointment(req: HmsCancelRequest):
+    """Cancel a live Pay-at-Hospital appointment in Pranaam HMS."""
+    return await kb.hms_cancel_offline_appointment(
+        appointment_no=req.appointment_no,
+        mr_no=req.mr_no,
+        access_token=req.access_token,
+        remarks=req.remarks,
+    )
 
 
 @app.get("/api/bookings")

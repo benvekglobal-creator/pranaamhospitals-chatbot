@@ -37,6 +37,42 @@ DOCTOR_IMAGES_DIR = (
 )
 IST = timezone(timedelta(hours=5, minutes=30))
 DAILY_SYNC_HOUR_IST = 5  # 5:00 AM IST daily master-data sync
+HMS_MIDDLEWARE_KEY = "$2b$10$5FnYj95ETCkrL3gK6p4zIeqigdvkpP8In5x.8K009CbaDgMc4G7VG"
+
+
+def normalize_indian_mobile(raw: str) -> str:
+    """Return clean 10-digit Indian mobile number (e.g. '7207960011') or empty string."""
+    digits = re.sub(r"\D", "", str(raw or ""))
+    if len(digits) == 12 and digits.startswith("91"):
+        digits = digits[2:]
+    elif len(digits) == 11 and digits.startswith("0"):
+        digits = digits[1:]
+    if len(digits) == 10 and digits[0] in "6789":
+        return digits
+    return ""
+
+
+def format_12h_to_24h(slot_str: str) -> str:
+    """Convert '12:00 PM' or '05:30 PM' -> '12:00' / '17:30' (HMS HH:MM format)."""
+    s = str(slot_str or "").strip()
+    if not s:
+        return "10:00"
+    for fmt in ("%I:%M %p", "%I:%M%p", "%H:%M:%S", "%H:%M"):
+        try:
+            return datetime.strptime(s.upper(), fmt).strftime("%H:%M")
+        except Exception:
+            continue
+    return s[:5]
+
+
+def age_to_dob_iso(age_str: str) -> str:
+    """Convert age string like '50' or '32 yrs' to approximate YYYY-MM-DD DOB for HMS signup."""
+    m = re.search(r"\d+", str(age_str or ""))
+    years = int(m.group(0)) if m else 30
+    years = max(0, min(years, 110))
+    now_ist = datetime.now(IST)
+    birth_year = max(1915, now_ist.year - years)
+    return f"{birth_year:04d}-01-01"
 
 
 def _fix_s3_image_url(raw_url: str) -> str:
@@ -799,6 +835,450 @@ class PranaamKnowledgeBase:
             if isinstance(res, dict):
                 out[d["id"]] = res
         return out
+
+    # ---------- Real-Time Live HMS OTP, Patient Lookup & Appointment Write APIs ----------
+
+    async def hms_send_otp(self, mobile: str) -> dict[str, Any]:
+        """Trigger a REAL Pranaam Hospitals SMS OTP via /apis/web/checkPatientAndSendOTP or /apis/web/sendotp."""
+        m10 = normalize_indian_mobile(mobile)
+        if not m10:
+            return {"ok": False, "error": "Please enter a valid 10-digit Indian mobile number."}
+
+        try:
+            async with httpx.AsyncClient(
+                base_url=BASE_URL,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; PranaamA2UIConcierge/2.0)", "Accept": "application/json"},
+                timeout=12.0,
+                verify=False,
+                follow_redirects=True,
+            ) as client:
+                resp = await client.post(
+                    "/apis/web/checkPatientAndSendOTP",
+                    data={"mobileNo": f"91{m10}"},
+                    headers={"Content-Type": "application/x-www-form-urlencoded"},
+                )
+                body = resp.json() if resp.status_code == 200 else {}
+                status = body.get("status")
+                if status == 0:
+                    return {
+                        "ok": True,
+                        "mode": "existing",
+                        "mobile": m10,
+                        "message": body.get("message") or f"OTP sent via Pranaam SMS to +91 {m10}.",
+                    }
+                if status == 2:
+                    # New mobile number -> trigger Pranaam's signup OTP endpoint
+                    sresp = await client.post(
+                        "/apis/web/sendotp",
+                        json={"mobileNo": m10},
+                        headers={"Content-Type": "application/json"},
+                    )
+                    sbody = sresp.json() if sresp.status_code == 200 else {}
+                    if sbody.get("status") == 0:
+                        return {
+                            "ok": True,
+                            "mode": "signup",
+                            "mobile": m10,
+                            "message": sbody.get("message") or f"Verification OTP sent via Pranaam SMS to +91 {m10}.",
+                        }
+                    return {
+                        "ok": False,
+                        "error": sbody.get("message") or "Could not send signup OTP via Pranaam HMS.",
+                    }
+                return {
+                    "ok": False,
+                    "error": body.get("message") or f"Pranaam HMS OTP service returned status {resp.status_code}.",
+                }
+        except Exception as exc:
+            logger.warning("HMS send_otp failed for %s: %s", m10, exc)
+            return {"ok": False, "error": f"Unable to reach Pranaam SMS service right now ({exc})."}
+
+    async def hms_verify_otp(self, mobile: str, otp: str, mode: str = "existing") -> dict[str, Any]:
+        """Verify Pranaam HMS SMS OTP and return accessToken + registered patient MR profiles."""
+        m10 = normalize_indian_mobile(mobile)
+        otp_clean = re.sub(r"\D", "", str(otp or ""))
+        if not m10 or len(otp_clean) < 4:
+            return {"ok": False, "error": "Please enter a valid mobile number and OTP."}
+
+        try:
+            async with httpx.AsyncClient(
+                base_url=BASE_URL,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; PranaamA2UIConcierge/2.0)", "Accept": "application/json"},
+                timeout=12.0,
+                verify=False,
+                follow_redirects=True,
+            ) as client:
+                if mode == "signup":
+                    resp = await client.post(
+                        "/apis/web/verifysignupOTP",
+                        json={"mobileNo": m10, "otp": otp_clean},
+                        headers={"Content-Type": "application/json"},
+                    )
+                    body = resp.json() if resp.status_code == 200 else {}
+                    if body.get("status") == 0:
+                        return {
+                            "ok": True,
+                            "mode": "signup",
+                            "mobile": m10,
+                            "access_token": body.get("accessToken") or "",
+                            "user_id": "",
+                            "patients": [],
+                            "message": "Mobile verified! Enter patient details to complete live booking.",
+                        }
+                    return {"ok": False, "error": body.get("message") or "Invalid OTP. Please check and try again."}
+
+                # Existing patient OTP verification
+                resp = await client.post(
+                    "/apis/web/verifyOTP",
+                    data={"mobileNo": f"91{m10}", "otp": otp_clean},
+                    headers={"Content-Type": "application/x-www-form-urlencoded"},
+                )
+                body = resp.json() if resp.status_code == 200 else {}
+                if body.get("status") != 0:
+                    return {"ok": False, "error": body.get("message") or "Invalid OTP. Please check and try again."}
+
+                access_token = str(body.get("accessToken") or "")
+                user_obj = body.get("user") if isinstance(body.get("user"), dict) else {}
+                user_id = str(user_obj.get("patientId") or user_obj.get("userId") or "")
+
+                patients: list[dict[str, Any]] = []
+                auth_headers = {"Authorization": f"Bearer {access_token}"} if access_token else {}
+                try:
+                    pres = await client.get(f"/apis/web/patientbymobilename?mobile=91{m10}", headers=auth_headers)
+                    pdata = pres.json() if pres.status_code == 200 else {}
+                    if pdata.get("status") == 0 and isinstance(pdata.get("result"), list):
+                        for row in pdata["result"]:
+                            if not isinstance(row, dict):
+                                continue
+                            mr = str(row.get("patientmr_no") or "").strip()
+                            nm = _title_case_name(row.get("patient_name") or "")
+                            if mr and nm:
+                                patients.append(
+                                    {
+                                        "mr_no": mr,
+                                        "name": nm,
+                                        "age": str(row.get("age") or "").strip(),
+                                        "gender": str(row.get("gender") or "").strip(),
+                                    }
+                                )
+                except Exception as pexc:
+                    logger.warning("patientbymobilename lookup failed: %s", pexc)
+
+                if not patients and access_token:
+                    try:
+                        pres2 = await client.get(
+                            f"/apis/web/patientbymobile?mobile=91{m10}",
+                            headers={**auth_headers, "middleware-key": HMS_MIDDLEWARE_KEY},
+                        )
+                        pdata2 = pres2.json() if pres2.status_code == 200 else {}
+                        if pdata2.get("status") == 0 and isinstance(pdata2.get("result"), list):
+                            for row in pdata2["result"]:
+                                if not isinstance(row, dict):
+                                    continue
+                                mr = str(row.get("patientmr_no") or "").strip()
+                                nm = _title_case_name(row.get("patient_name") or "")
+                                if mr and nm:
+                                    patients.append(
+                                        {
+                                            "mr_no": mr,
+                                            "name": nm,
+                                            "age": str(row.get("age") or "").strip(),
+                                            "gender": str(row.get("gender") or "").strip(),
+                                        }
+                                    )
+                    except Exception:
+                        pass
+
+                return {
+                    "ok": True,
+                    "mode": "existing",
+                    "mobile": m10,
+                    "access_token": access_token,
+                    "user_id": user_id or (patients[0]["mr_no"] if patients else ""),
+                    "patients": patients,
+                    "message": (
+                        f"Verified! Found {len(patients)} registered patient profile(s)."
+                        if patients
+                        else "Mobile verified with Pranaam HMS."
+                    ),
+                }
+        except Exception as exc:
+            logger.warning("HMS verify_otp failed for %s: %s", m10, exc)
+            return {"ok": False, "error": f"Unable to verify OTP right now ({exc})."}
+
+    async def hms_get_consultation_price(
+        self,
+        doctor_id: str,
+        mr_no: str,
+        branch_name: str,
+        access_token: str = "",
+    ) -> dict[str, Any]:
+        """Fetch live consultation charge & visitType from Pranaam HMS."""
+        branch = self.get_branch(branch_name) or self.branches[0]
+        clnorgcode = branch["hospital_id"]
+        headers = {
+            "User-Agent": "Mozilla/5.0",
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "middleware-key": HMS_MIDDLEWARE_KEY,
+        }
+        if access_token:
+            headers["Authorization"] = f"Bearer {access_token}"
+        try:
+            async with httpx.AsyncClient(base_url=BASE_URL, timeout=10.0, verify=False) as client:
+                resp = await client.get(
+                    f"/apis/web/fullconsultationprice?doctorId={doctor_id}&mrnumber={mr_no}&hospitalId={clnorgcode}",
+                    headers=headers,
+                )
+                body = resp.json() if resp.status_code == 200 else {}
+                res = body.get("result") if isinstance(body.get("result"), dict) else {}
+                if body.get("status") == 0 and res:
+                    charge = res.get("consultationCharge") or 0
+                    return {
+                        "ok": True,
+                        "visit_type": str(res.get("visitType") or "1"),
+                        "visit_type_name": str(res.get("visitTypeName") or "Consultation"),
+                        "consultation_charge": float(charge) if str(charge).replace(".", "", 1).isdigit() else 0,
+                    }
+        except Exception as exc:
+            logger.warning("fullconsultationprice failed: %s", exc)
+        return {"ok": False, "visit_type": "1", "visit_type_name": "Consultation", "consultation_charge": 0}
+
+    async def hms_create_appointment(
+        self,
+        *,
+        doctor_id: str,
+        doctor_name: str,
+        branch_name: str,
+        consult_type: str,
+        appt_date: str,
+        slot_label: str,
+        patient_name: str,
+        patient_phone: str,
+        patient_age: str = "",
+        gender: str = "Male",
+        access_token: str = "",
+        mr_no: str = "",
+        user_id: str = "",
+        hms_mode: str = "existing",
+    ) -> dict[str, Any]:
+        """Create a REAL live appointment in Pranaam Hospitals HMS (Pay at Hospital) and trigger official SMS."""
+        m10 = normalize_indian_mobile(patient_phone)
+        if not m10:
+            return {"ok": False, "error": "Invalid 10-digit mobile number."}
+
+        branch = self.get_branch(branch_name) or self.branches[0]
+        clnorgcode = branch["hospital_id"]
+        hosp_name = branch["short_name"]
+        state_id = "102" if hosp_name.lower() == "guntur" else "137"  # 102=AP, 137=Telangana
+
+        g_lower = str(gender or "Male").lower()
+        gender_code = "F" if "female" in g_lower else ("M" if "male" in g_lower else "O")
+        name_parts = [p for p in str(patient_name or "Patient").strip().split() if p]
+        first_name = name_parts[0] if name_parts else "Patient"
+        last_name = " ".join(name_parts[1:]) if len(name_parts) > 1 else "."
+        dob_iso = age_to_dob_iso(patient_age)
+
+        is_video = "video" in str(consult_type or "").lower()
+        cons_type_code = "006" if is_video else "001"
+        appt_time_24 = "00:00" if is_video else format_12h_to_24h(slot_label)
+
+        try:
+            async with httpx.AsyncClient(
+                base_url=BASE_URL,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; PranaamA2UIConcierge/2.0)", "Accept": "application/json"},
+                timeout=15.0,
+                verify=False,
+                follow_redirects=True,
+            ) as client:
+                token = str(access_token or "").strip()
+                patient_mr = str(mr_no or "").strip()
+                uid = str(user_id or "").strip()
+
+                # 1. If brand-new mobile number (signup mode) or new family member, register patient in HMS first
+                if hms_mode == "signup" and not patient_mr:
+                    sresp = await client.post(
+                        "/apis/web/signup",
+                        json={
+                            "FirstName": first_name,
+                            "LastName": last_name,
+                            "Dob": dob_iso,
+                            "Gender": gender_code,
+                            "Mobile": m10,
+                            "Relation": "000",
+                            "stateId": state_id,
+                            "CountryMobileCode": "+91",
+                            "country": "India",
+                        },
+                    )
+                    sbody = sresp.json() if sresp.status_code == 200 else {}
+                    if sbody.get("status") != 0 and not sbody.get("success"):
+                        return {
+                            "ok": False,
+                            "error": sbody.get("message") or "Could not register new patient profile in Pranaam HMS.",
+                        }
+                    token = str(sbody.get("accessToken") or token)
+                    uobj = sbody.get("user") if isinstance(sbody.get("user"), dict) else {}
+                    patient_mr = str(sbody.get("mrno") or uobj.get("patientId") or "")
+                    uid = str(uobj.get("patientId") or uobj.get("userId") or patient_mr)
+                    if not patient_mr and token:
+                        try:
+                            pres = await client.get(
+                                f"/apis/web/patientbymobilename?mobile=91{m10}",
+                                headers={"Authorization": f"Bearer {token}"},
+                            )
+                            pdata = pres.json() if pres.status_code == 200 else {}
+                            rows = pdata.get("result") if isinstance(pdata.get("result"), list) else []
+                            if rows:
+                                patient_mr = str(rows[-1].get("patientmr_no") or "")
+                                uid = uid or patient_mr
+                        except Exception:
+                            pass
+
+                elif (not patient_mr or patient_mr == "NEW") and token:
+                    rresp = await client.post(
+                        "/apis/web/registerpatient",
+                        json={
+                            "FirstName": first_name,
+                            "LastName": last_name,
+                            "Dob": dob_iso,
+                            "Gender": gender_code,
+                            "Mobile": m10,
+                            "Relation": "000",
+                            "stateId": state_id,
+                            "CountryMobileCode": "+91",
+                            "country": "India",
+                        },
+                        headers={"Authorization": f"Bearer {token}"},
+                    )
+                    rbody = rresp.json() if rresp.status_code == 200 else {}
+                    if rbody.get("status") == 0 or rbody.get("success"):
+                        patient_mr = str(rbody.get("mrno") or rbody.get("patientId") or "")
+                        if not patient_mr:
+                            pres = await client.get(
+                                f"/apis/web/patientbymobilename?mobile=91{m10}",
+                                headers={"Authorization": f"Bearer {token}"},
+                            )
+                            pdata = pres.json() if pres.status_code == 200 else {}
+                            rows = pdata.get("result") if isinstance(pdata.get("result"), list) else []
+                            if rows:
+                                patient_mr = str(rows[-1].get("patientmr_no") or "")
+
+                if not patient_mr or not token:
+                    return {
+                        "ok": False,
+                        "error": "Please verify your mobile number via OTP first so Pranaam HMS can confirm and send your SMS.",
+                    }
+
+                auth_headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+
+                # 2. Fetch live consultation price & visitType from HMS
+                price_info = await self.hms_get_consultation_price(
+                    doctor_id=doctor_id,
+                    mr_no=patient_mr,
+                    branch_name=hosp_name,
+                    access_token=token,
+                )
+                amount = price_info.get("consultation_charge") or 0
+                visit_type = price_info.get("visit_type") or "1"
+                visit_type_name = price_info.get("visit_type_name") or "Consultation"
+
+                # 3. Create order ID (same sequence as pranaamhospitals.com Pay-at-Hospital flow)
+                order_id = ""
+                try:
+                    oresp = await client.post(
+                        "/apis/web/createorder",
+                        json={"amount": amount, "patientId": patient_mr, "doctorId": doctor_id},
+                        headers=auth_headers,
+                    )
+                    obody = oresp.json() if oresp.status_code == 200 else {}
+                    if obody.get("status") == 0 and obody.get("orderId"):
+                        order_id = str(obody["orderId"])
+                except Exception as oexc:
+                    logger.warning("HMS createorder optional step failed: %s", oexc)
+
+                # 4. Create the REAL appointment in Pranaam HMS (Pay at Hospital -> paymentStatus: Pending)
+                appt_payload = {
+                    "doctorCode": doctor_id,
+                    "doctorName": doctor_name,
+                    "patientId": patient_mr,
+                    "patientName": patient_name,
+                    "amount": amount,
+                    "appointmentDate": appt_date,
+                    "appointmentTime": appt_time_24,
+                    "visit_type": visit_type,
+                    "consType": cons_type_code,
+                    "clnorgcode": clnorgcode,
+                    "hospitalName": hosp_name,
+                    "userId": uid or patient_mr,
+                    "mobile": m10,
+                    "razorpayPaymentId": "",
+                    "razorpayOrderId": "",
+                    "razorpaySignature": "",
+                    "orderId": order_id,
+                    "paymentStatus": "Pending",
+                }
+                cresp = await client.post("/apis/web/createappointment", json=appt_payload, headers=auth_headers)
+                cbody = cresp.json() if cresp.status_code == 200 else {}
+                logger.info("HMS createappointment response (%s): %s", cresp.status_code, cbody)
+
+                if cbody.get("success") or cbody.get("status") == 0 or cbody.get("appointmentNo"):
+                    appt_no = str(cbody.get("appointmentNo") or cbody.get("billNo") or order_id or "").strip()
+                    return {
+                        "ok": True,
+                        "appointment_no": appt_no or f"HMS-{m10[-4:]}",
+                        "bill_no": str(cbody.get("billNo") or ""),
+                        "mr_no": patient_mr,
+                        "amount": amount,
+                        "visit_type_name": visit_type_name,
+                        "access_token": token,
+                        "message": str(cbody.get("message") or "Live HMS appointment booked and official SMS sent."),
+                    }
+
+                return {
+                    "ok": False,
+                    "error": str(cbody.get("message") or f"Pranaam HMS declined booking (HTTP {cresp.status_code})."),
+                }
+        except Exception as exc:
+            logger.warning("HMS createappointment failed: %s", exc)
+            return {"ok": False, "error": f"Failed to reach Pranaam HMS booking API ({exc})."}
+
+    async def hms_cancel_offline_appointment(
+        self,
+        appointment_no: str,
+        mr_no: str,
+        access_token: str,
+        remarks: str = "Cancelled by patient via Pranaam AI Concierge",
+    ) -> dict[str, Any]:
+        """Cancel a live Pay-at-Hospital HMS appointment via /apis/web/cancelofflineappointment."""
+        if not appointment_no or not mr_no or not access_token:
+            return {"ok": False, "error": "Missing appointment reference or verification token."}
+        try:
+            async with httpx.AsyncClient(
+                base_url=BASE_URL,
+                headers={
+                    "User-Agent": "Mozilla/5.0",
+                    "Accept": "application/json",
+                    "Content-Type": "application/json",
+                    "Authorization": f"Bearer {access_token}",
+                },
+                timeout=12.0,
+                verify=False,
+            ) as client:
+                resp = await client.post(
+                    "/apis/web/cancelofflineappointment",
+                    json={
+                        "appointmentNo": appointment_no,
+                        "cancelledBy": mr_no,
+                        "Remarks": remarks,
+                    },
+                )
+                body = resp.json() if resp.status_code == 200 else {}
+                if body.get("success") or body.get("status") == 0:
+                    return {"ok": True, "message": body.get("message") or "Appointment cancelled in Pranaam HMS."}
+                return {"ok": False, "error": body.get("message") or f"Could not cancel appointment (HTTP {resp.status_code})."}
+        except Exception as exc:
+            return {"ok": False, "error": f"Unable to cancel appointment right now ({exc})."}
 
     # ---------- Lookup & Exact Branch-Wise Search Helpers ----------
 
